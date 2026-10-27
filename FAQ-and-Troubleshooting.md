@@ -1,0 +1,53 @@
+## General
+
+**Is Pomo free?** Yes. Ask Pomo uses your own AI key, so the provider bills you directly for what you use; everything else costs nothing.
+
+**Does it work on Mac or Linux?** No. Pomo is built on Windows features (the taskbar, media controls, speech, global shortcuts), so it's Windows 10 and 11 only.
+
+**Windows says "Windows protected your PC".** The installer isn't code-signed, so SmartScreen warns about it. Click **More info**, then **Run anyway**. Only download Pomo from the [Releases page](https://github.com/sahilwagh99/pomo/releases). Each release has a `Pomo-Setup.exe.sha256` file; compare it with `Get-FileHash Pomo-Setup.exe` in PowerShell if you want to be sure.
+
+**My antivirus flagged it.** Unsigned apps packaged with PyInstaller are sometimes flagged by mistake. Check the checksum as above, then allow it in your antivirus.
+
+**Where did the timer go?** Click Pomo's tray icon (it may be in the hidden icons under the **^**), or press **Ctrl+Alt+Shift+H**. If the orb ended up off-screen, click **Move timer to the bottom-right corner** in *Settings > General*.
+
+**Can I move my history to a new PC?** Yes, copy `%APPDATA%\Pomo` across with Pomo closed on both. Re-enter your API keys on the new PC. See [Settings](Settings#where-your-data-lives).
+
+## Updates
+
+**How do I update?** From 1.5 on, Pomo does it for you: when a new version is ready, a card offers **Update now**. See [Getting Started](Getting-Started#updating). On 1.4 or earlier, download and run the latest installer once.
+
+**The update card never shows.** Check that updates are on in *Settings > General* and click **Check now**. Pomo never offers an update during a focus session, and *Later* waits until tomorrow.
+
+**The update didn't take.** After two tries that don't work, Pomo offers the download page instead. Download `Pomo-Setup.exe` and run it; your history and settings are kept. Portable copies and copies installed for all users always get a download link instead of the one-click update.
+
+## Sound, music and voice
+
+**I can't hear the focus sounds.** Check the focus sound volume in *Settings > General* and your Windows volume. Pomo plays through your default output device.
+
+**Pomo doesn't show my music.** Pomo sees players that appear in Windows' media controls (the box that shows when you press a volume key). Check that music controls are on in *Settings > General*. To see what Pomo sees, run `"%LOCALAPPDATA%\Programs\Pomo\Pomo.exe" --media-check | more` in Command Prompt.
+
+**Talk to Pomo doesn't hear me.** Allow desktop apps to use your microphone in Windows *Settings > Privacy & security > Microphone*. With *This PC* picked, Windows needs a speech recognizer for your language (*Settings > Time & language > Speech*). OpenAI or Gemini need a saved key for that provider.
+
+## Shortcuts
+
+**A shortcut doesn't work.** Another app may have taken that key combination first. *Settings > Shortcuts* lists any that are *Not working right now*; pick a different combination. Also check that shortcuts are on there.
+
+## Coding agents
+
+**Pomo doesn't see my Claude Code session.** Connect it in *Settings > Agents*, then start a new Claude Code session (running ones don't pick up new hooks). Pomo must be running.
+
+**Codex isn't showing up.** Codex asks you to trust new hooks once: run `/hooks` in Codex and trust Pomo's.
+
+**Gemini isn't showing up.** Pomo needs a Gemini CLI version with hooks. Update Gemini CLI, then reconnect in *Settings > Agents*.
+
+**The approval card went away and the terminal asked instead.** That's the wait time running out (60 seconds by default). Change it in *Settings > Agents*. Nothing is approved without your click.
+
+**Claude's replies don't come to Pomo.** Pomo only asks you when no terminal or code editor is in front, so you aren't asked twice. At your terminal, answer there as usual.
+
+**Does Pomo slow my agent down?** No. Everything except answering runs in the background, and if Pomo isn't running, your agent behaves exactly as before.
+
+**How do I remove Pomo from my agents' settings?** Click **Disconnect** for each agent in *Settings > Agents*. Only Pomo's own entries are removed.
+
+## Still stuck?
+
+[Open an issue](https://github.com/sahilwagh99/pomo/issues) with your Windows version, your Pomo version (at the bottom of *Settings > General*), and what you expected to happen.

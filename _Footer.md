@@ -1,0 +1,1 @@
+Pomo is free for Windows 10 and 11 &middot; [Download](https://github.com/sahilwagh99/pomo/releases/latest/download/Pomo-Setup.exe) &middot; [Releases](https://github.com/sahilwagh99/pomo/releases) &middot; [Report a problem](https://github.com/sahilwagh99/pomo/issues)

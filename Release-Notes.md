@@ -1,0 +1,61 @@
+Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
+
+## 1.6.0 (October 27, 2026): Pomo's room
+
+- **Pomo's room:** a cozy room on the dashboard that fills up with 20 items earned from focus hours, daily quests and Perfect days (a desk, plants, string lights, a trophy shelf, a sleepy cat and more). See [Rewards](Rewards#pomos-room).
+- New items move straight in, and the session or quest card says so, with a *See room* button.
+- Click any spot to swap what's there or leave it empty; click Pomo to poke him.
+- *Room items*: what's next to earn each way, and every item so far.
+- The window follows the time of day, lights and lamps glow in the evening, Pomo dozes late at night, and the wall clock shows the real time.
+- *Pomo's room* in the right-click menu.
+
+## 1.5.1 (October 26, 2026)
+
+- Rain and café murmur are now real recordings, in stereo, made into seamless loops.
+- A focus sound plays on a loop until you turn it off. *Only while I focus* is now opt-in.
+
+## 1.5.0 (October 26, 2026)
+
+**Agents**
+- Codex CLI and Gemini CLI: live status, approvals (Codex), replies when a turn ends, and changes to review.
+- Review queue: when an agent changes files, Pomo offers reviewing them as your next focus task.
+
+**Focus**
+- *Where was I?* when a break ends: your task, the window you were in (one click brings it back), what your agents did, and parked thoughts.
+- Sessions named after the project and git branch open in your editor.
+- Pomo cheers you on gently at halfway, 5 minutes left and the last minute.
+- Focus sounds: rain, café murmur, brown noise and a lo-fi loop.
+- Daily quests with badges, and three outfits earned with quests.
+
+**More**
+- Talk to Pomo: hold a shortcut and ask out loud; replies read aloud.
+- The taskbar button: the countdown as progress, and reset, play/pause and skip on hover.
+- A games picker with Petal Catch, Mochi Stack and Memory Match.
+- One-click updates from GitHub: downloaded in the background, verified against GitHub's checksum, installed silently with *Update now*.
+
+## 1.4.0 (October 26, 2026)
+
+- **Focus helpers:** session ratings and length tips, the distraction check-in, away detection, park a thought, Breathe with Pomo, quiet focus, global shortcuts, music following the timer, and the focus garden with four outfits.
+- **Agents:** agent-paced pomodoros, answering Claude's questions and replying when a turn ends from Pomo, deny with a note, and agent overlap on the dashboard.
+- **Ask Pomo:** Anthropic, OpenAI, Gemini, xAI and OpenRouter, each with its own key; tools to start sessions, set tasks, plan and change lengths; the *My day* review.
+- **Look:** Peach, Mint and Plum themes, six new outfits, and Pomo dressing for what you're doing.
+
+## 1.3.0 (October 19, 2026)
+
+- Music controls: see what's playing on Spotify, YouTube or any app in Windows' media controls, and play, pause or skip from Pomo.
+- Pomo listens along with headphones, a sway and floating notes.
+
+## 1.2.0 (October 19, 2026)
+
+- FocusOrb is now **Pomo**. The installer removes FocusOrb, and Pomo brings over your data.
+- The island is the default, with a welcome card offering the orb.
+- Ask Pomo with your own key, and buttons on the timer for Ask Pomo and the timer style.
+- Run on startup, Sakura, Lavender and Blueberry themes, eight outfits, petting, treats and Petal Catch.
+
+## 1.1.0 (October 19, 2026), as FocusOrb
+
+- Pomo the buddy, the Matcha and Cocoa themes, the top island, coding agent status and approvals, Ask Pomo, and agent activity on the dashboard.
+
+## 1.0.0 (October 19, 2026), as FocusOrb
+
+- The first release: a floating Pomodoro timer with a focus dashboard.

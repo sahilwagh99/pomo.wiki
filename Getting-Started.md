@@ -1,0 +1,40 @@
+## Install
+
+1. Download **[Pomo-Setup.exe](https://github.com/sahilwagh99/pomo/releases/latest/download/Pomo-Setup.exe)**. You don't need the source code.
+2. Run it. The installer isn't code-signed, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info**, then **Run anyway**.
+3. Choose whether you want a desktop shortcut and whether Pomo should run on startup, then click **Finish**.
+
+Pomo installs for your Windows account only, so it needs no admin rights. You need Windows 10 or 11, 64-bit.
+
+**No installer?** Download the [portable zip](https://github.com/sahilwagh99/pomo/releases/latest/download/Pomo-portable.zip), extract it anywhere and run `Pomo.exe`. The portable copy can't update itself: when a new version is out, it shows a download link instead.
+
+## Your first session
+
+Pomo opens as a little island at the top of your screen and says hi.
+
+1. **Pick a style.** Keep the island, or click **Switch to orb** on the welcome card for a round timer you can drag anywhere. The style button on the timer switches back and forth any time.
+2. **Start.** Hover the timer and click the round play button (or press **Space** while the timer has focus). The default is 25 minutes of focus, then a 5-minute break, with a 15-minute long break after every four.
+3. **Name it (optional).** Right-click the timer and choose *Set task*, or let Pomo [name the session after the project in your editor](Focus-Helpers#sessions-named-after-your-project).
+4. **Take your break.** When the session ends, a card offers *Start break* and asks *How was that?* with three faces. One tap helps Pomo [learn what works for you](Focus-Helpers#learns-what-works-for-you).
+
+Change the lengths, your daily goal and auto-start in *Settings > Timer*. See [Using the Timer](Using-the-Timer) for every control.
+
+## Updating
+
+Pomo updates itself (from 1.5 on). Every few hours it asks GitHub whether a new version is out. When one is, it downloads the installer in the background and checks it against GitHub's SHA-256 checksum. Then a card says *Pomo 1.6.0 is ready* with:
+
+- **Update now:** Pomo closes, installs the update silently in the same folder (your startup and shortcut choices are kept), and starts again. Your history and settings are kept, and a card tells you what's new.
+- **Later:** asks again tomorrow.
+- **What's new:** opens the release notes.
+
+Pomo never asks in the middle of a focus session. You can also update from *Update to Pomo X* in the right-click menu, or with **Check now** and **Update now** in *Settings > General*, where you can also turn updates off.
+
+On 1.4 or earlier, download and run the newest installer once; from then on, updates come to you.
+
+## Uninstall
+
+Open Windows *Settings > Apps > Installed apps*, find **Pomo** and choose **Uninstall**. You'll be asked whether to keep your history. If you connected coding agents, click **Disconnect** for each in *Settings > Agents* first, so their settings files no longer mention Pomo (leaving them is harmless: the hooks do nothing when Pomo isn't there).
+
+## Coming from FocusOrb?
+
+Pomo used to be called FocusOrb. Run `Pomo-Setup.exe` and it removes FocusOrb for you. On its first launch, Pomo brings over your history, settings, saved API key and Claude Code connection. The old `%APPDATA%\FocusOrb` folder is left in place as a backup; delete it whenever you like.

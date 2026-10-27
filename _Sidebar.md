@@ -1,0 +1,23 @@
+**[Pomo wiki](Home)**
+
+**Start here**
+- [Getting Started](Getting-Started)
+- [Using the Timer](Using-the-Timer)
+- [Meet Pomo](Meet-Pomo)
+
+**Features**
+- [Focus Helpers](Focus-Helpers)
+- [Rewards](Rewards)
+  - [Pomo's room](Rewards#pomos-room)
+- [Dashboard](Dashboard)
+- [Coding Agents](Coding-Agents)
+- [Ask Pomo](Ask-Pomo)
+
+**Reference**
+- [Settings](Settings)
+- [Privacy](Privacy)
+- [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+- [Release Notes](Release-Notes)
+- [For Developers](For-Developers)
+
+[Download Pomo](https://github.com/sahilwagh99/pomo/releases/latest/download/Pomo-Setup.exe)

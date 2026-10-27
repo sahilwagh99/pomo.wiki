@@ -21,13 +21,20 @@ Change the lengths, your daily goal and auto-start in *Settings > Timer*. See [U
 
 ## Updating
 
-Pomo updates itself (from 1.5 on). Every few hours it asks GitHub whether a new version is out. When one is, it downloads the installer in the background and checks it against GitHub's SHA-256 checksum. Then a card says *Pomo 1.6.0 is ready* with:
+Pomo updates itself (from 1.5 on). Every hour it asks GitHub whether a new version is out (from 1.6.1; earlier versions check every few hours). When one is, it downloads the installer in the background and checks it against GitHub's SHA-256 checksum. Then a card pops up: *Pomo 1.6.1 is available*, with:
 
 - **Update now:** Pomo closes, installs the update silently in the same folder (your startup and shortcut choices are kept), and starts again. Your history and settings are kept, and a card tells you what's new.
 - **Later:** asks again tomorrow.
 - **What's new:** opens the release notes.
 
-Pomo never asks in the middle of a focus session. You can also update from *Update to Pomo X* in the right-click menu, or with **Check now** and **Update now** in *Settings > General*, where you can also turn updates off.
+When the card shows up:
+
+- **In the middle of a focus session,** it waits for your break.
+- **While you're away from the PC,** it waits for you to come back.
+- **If you don't answer it,** it comes back a couple of hours later.
+- **With the timer hidden (or pop-up cards off),** you get a Windows notification instead. Click it and the card appears.
+
+You can also update from *Update to Pomo X* in the right-click menu, or with **Check now** and **Update now** in *Settings > General*, where you can also turn updates off.
 
 On 1.4 or earlier, download and run the newest installer once; from then on, updates come to you.
 

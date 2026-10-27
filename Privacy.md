@@ -7,7 +7,7 @@ Pomo has no account, no server and no analytics. Your history stays on your PC. 
 | You ask Ask Pomo something | The AI provider you picked (Anthropic, OpenAI, Google, xAI or OpenRouter) | Your question, plus a short summary: timer state, focus stats, task names, your plan, parked thoughts, how sessions felt, your focus score, and agent activity (project names, prompts and tool counts) |
 | You check or load models for a key | That provider | Your key, to check it (a free call that uses no tokens) |
 | You talk to Pomo with OpenAI or Gemini picked | OpenAI or Google | The recording of what you said |
-| Every few hours, with updates on | GitHub's public API | A request for the latest release. Nothing about you is sent. |
+| Every hour, with updates on | GitHub's public API | A request for the latest release. Nothing about you is sent. |
 | An update is ready | GitHub | The installer download |
 
 Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *This PC* for Talk to Pomo to keep your voice on your PC.

@@ -34,7 +34,7 @@ The workflow in `.github/workflows/release.yml` builds on every push. A version 
 
 1. Bump `APP_VERSION` in `pomodoro/__init__.py` and commit.
 2. Tag and push the tag: `git tag v1.7.0` then `git push origin v1.7.0`.
-3. GitHub Actions attaches `Pomo-Setup.exe`, `Pomo-Setup.exe.sha256` and `Pomo-portable.zip` to the release. Installed copies of Pomo find it within a few hours, verify the installer against the checksum and offer the one-click update.
+3. GitHub Actions attaches `Pomo-Setup.exe`, `Pomo-Setup.exe.sha256` and `Pomo-portable.zip` to the release. Installed copies of Pomo find it within an hour, verify the installer against the checksum and offer the one-click update.
 
 ## How it fits together
 

@@ -1,5 +1,10 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.6.1 (October 27, 2026): update pop-up, faster dashboard
+
+- **Pomo tells you when an update is out.** It checks GitHub every hour (it was every few hours) and pops up *Pomo 1.6.1 is available* as soon as the update is downloaded and verified. The card waits for your break if you're focusing and for you to come back if you're away, and comes back later if it goes unanswered. With the timer hidden, you get a Windows notification instead: click it to update.
+- **A faster dashboard.** The room is drawn once and only Pomo is animated, the session log no longer rebuilds every minute, and badges and room items are drawn once and reused. Refreshing the dashboard went from about 0.4 seconds to under 0.02.
+
 ## 1.6.0 (October 27, 2026): Pomo's room
 
 - **Pomo's room:** a cozy room on the dashboard that fills up with 20 items earned from focus hours, daily quests and Perfect days (a desk, plants, string lights, a trophy shelf, a sleepy cat and more). See [Rewards](Rewards#pomos-room).

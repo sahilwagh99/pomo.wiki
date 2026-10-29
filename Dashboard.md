@@ -12,6 +12,7 @@ Open the dashboard with the chart button on the timer, *Dashboard* in the right-
 - **Time of day** and **Weekday rhythm:** when you focus best.
 - **Focus garden:** your sakura tree and the next outfit to earn. See [Rewards](Rewards#focus-garden).
 - **Insights:** your best focus length, how your sessions felt, your focus score, and which apps your focus time went to (with the distraction check-in on).
+- **My path** and **Study log:** your goal and today's step, your log's streak, review cards due (with a **Review cards** button), the focus ladder's next rung, and the urges you rode out today. See [Study Coach](Study-Coach) and [Learn and Train](Learn-and-Train).
 - **Today's quests** and **Badges:** today's three quests with progress, and every badge you've earned. See [Rewards](Rewards#daily-quests-and-badges).
 - **Pomo's room** and **Room items:** the room you're furnishing, what's next to earn, and every item so far. See [Rewards](Rewards#pomos-room).
 - **Coding agents:** today's sessions, prompts, tool calls, files edited, commands and approvals; how long agents worked and how much of it overlapped with your focus and breaks; what's running now; and changes waiting for your review. See [Coding Agents](Coding-Agents).

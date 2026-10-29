@@ -8,6 +8,7 @@ Pomo is a soft matcha mochi with a sakura blossom who sits on your timer and kee
 - Pomo looks determined while you focus, relaxes with happy closed eyes on breaks, and sometimes does a little dance.
 - Pomo bounces when the next session is ready and jumps for joy when you finish one. Reach your daily goal and there's confetti.
 - Leave the timer idle for a few minutes and Pomo dozes off.
+- While you focus, Pomo reads his own little book, eyes moving along the lines ([Study with Pomo](Learn-and-Train#study-with-pomo)).
 - Poke Pomo: once is fine, a few times gets you a grumpy face, and keep going for a dizzy one.
 - While your coding agents work, a little thought bubble appears over Pomo's head. When one needs you, it turns into a "!".
 

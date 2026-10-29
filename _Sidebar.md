@@ -7,6 +7,7 @@
 
 **Features**
 - [Study Coach](Study-Coach)
+- [Learn and Train](Learn-and-Train)
 - [Ultra Focus](Ultra-Focus)
 - [Focus Helpers](Focus-Helpers)
 - [Rewards](Rewards)

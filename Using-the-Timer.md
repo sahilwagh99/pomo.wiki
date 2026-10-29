@@ -37,7 +37,7 @@ Switch between them with the style button on the timer, *Timer style* in the rig
 
 ## The right-click menu
 
-Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task, your plan, park a thought, parked thoughts, daily goal, timer style, theme, Pomo's outfit, Pomo's room, Study (today's step, just 10 minutes, my path, study log), Ultra focus, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
+Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task, your plan, park a thought, parked thoughts, daily goal, timer style, theme, Pomo's outfit, Pomo's room, Study (today's step, just 10 minutes, my path, study log, Teach Pomo, review cards, ride the urge), Ultra focus, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
 
 ## On the taskbar
 

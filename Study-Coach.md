@@ -1,4 +1,4 @@
-For when the hard part isn't the timer, it's knowing what to study, getting started, and believing you can. The study coach has four parts: **My path**, **Start small**, the **Study log** and **App lock**.
+For when the hard part isn't the timer, it's knowing what to study, getting started, and believing you can. The study coach has four parts: **My path**, **Start small**, the **Study log** and **App lock**. To grow real interest in each step and train your focus, see [Learn and Train](Learn-and-Train).
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/study.png" alt="The My path window, the morning card with today's step, and a session card asking if the step is done" width="100%"></p>
 
@@ -68,6 +68,7 @@ Easily pulled away by games? App lock puts them away while you focus.
 During a focus session, when a locked app comes to the front, Pomo minimizes it and shows a card:
 
 - **Back to work** brings back the window you were working in.
+- **Ride the urge**: 90 seconds of breathing with Pomo while the urge passes. See [Learn and Train](Learn-and-Train#ride-the-urge).
 - **Close** the app.
 - **Unlock until my break**, after a 10-second wait, so it's a decision rather than a reflex.
 

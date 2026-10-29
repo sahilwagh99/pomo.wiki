@@ -1,5 +1,15 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.8.0 (October 29, 2026): learn it for real, train your focus
+
+- **[Curious first](Learn-and-Train#curious-first):** when a focus session starts on a step of your path, Pomo asks one intriguing question the step will answer, and you can guess.
+- **[Teach Pomo](Learn-and-Train#teach-pomo):** when a step is done, explain it to Pomo. He plays a curious beginner and asks one follow-up, and your explanation goes in your study log.
+- **[Review cards](Learn-and-Train#review-cards):** what you taught becomes three cards that come back after 1, 3, 7, 14 and 30 days, on the morning card, the dashboard and *Study > Review cards*. Add your own too.
+- **[Focus ladder](Learn-and-Train#focus-ladder):** sessions start short and grow 5 minutes after three clean ones in a row, up to your goal; two stopped early take 5 off.
+- **[Ride the urge](Learn-and-Train#ride-the-urge):** 90 seconds of breathing with Pomo while the urge to play rises and passes, from the lock card, the Study menu or before powering down Ultra focus.
+- **[Study with Pomo](Learn-and-Train#study-with-pomo):** Pomo reads his own little book beside your timer while you focus.
+- The dashboard's study card shows cards due, the ladder's next rung and urges ridden out today.
+
 ## 1.7.0 (October 29, 2026): study coach, app lock and Ultra focus
 
 - **[Ultra focus](Ultra-Focus):** a lightning button beside Pomo. Drag in the apps to block, and Pomo powers up (golden hair, fire in his eyes, a crackling aura, ULTRA FOCUS). Those apps stay blocked, breaks included, until you power down after a 10-second wait. The timer says ULTRA FOCUS while it's on.

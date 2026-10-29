@@ -29,7 +29,7 @@ A focus session starts at the burst (untick *Start a focus session now* if you d
 
 ## Powering down
 
-Click the lightning button again (or *Power down Ultra focus…* on the lock card). Pomo shows what will unlock and asks: *is this a break you planned, or a distraction knocking?* **Power down** unlocks after a 10-second wait; **Stay Ultra** keeps going. Pomo's hair and aura fade away.
+Click the lightning button again (or *Power down Ultra focus…* on the lock card). Pomo shows what will unlock and asks: *is this a break you planned, or a distraction knocking?* **Power down** unlocks after a 10-second wait; **Stay Ultra** keeps going; **Ride the urge first** gives the urge [90 seconds to pass](Learn-and-Train#ride-the-urge). Pomo's hair and aura fade away.
 
 ## Ultra focus and App lock
 

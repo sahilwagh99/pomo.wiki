@@ -40,6 +40,14 @@
 
 **How do I leave Ultra focus?** Click the lightning button beside Pomo, wait the 10 seconds, then **Power down**. It stays on across restarts until you do.
 
+## Learning and focus training
+
+**Pomo didn't ask a curious question.** It asks when a focus session starts on a step of [your path](Study-Coach#my-path), once per step, with an AI key saved in Ask Pomo and the learning loop on in *Settings > Focus*. A session with another task, or a step it already asked about, gets none.
+
+**My focus length keeps changing.** That's the [focus ladder](Learn-and-Train#focus-ladder): it sets your focus length and moves it 5 minutes at a time. Turn it off in *Settings > Focus* to pick your own length again.
+
+**Where are my review cards?** In *Study > Review cards* in the right-click menu. Cards only show on the days they're due; the morning card and the dashboard tell you how many.
+
 ## Coding agents
 
 **Pomo doesn't see my Claude Code session.** Connect it in *Settings > Agents*, then start a new Claude Code session (running ones don't pick up new hooks). Pomo must be running.

@@ -8,6 +8,8 @@ Pomo has no account, no server and no analytics. Your history stays on your PC. 
 | You check or load models for a key | That provider | Your key, to check it (a free call that uses no tokens) |
 | You talk to Pomo with OpenAI or Gemini picked | OpenAI or Google | The recording of what you said |
 | You ask Pomo to check your study log's English | The AI provider you picked | That entry of your log |
+| A focus session starts on a step of your path, with the learning loop on | The AI provider you picked | Your goal, the milestone and the step's name, to ask a curious question |
+| You teach Pomo a step | The AI provider you picked | Your goal, the milestone and the step's name, and what you write; then what you taught, to make review cards |
 | Every hour, with updates on | GitHub's public API | A request for the latest release. Nothing about you is sent. |
 | An update is ready | GitHub | The installer download |
 
@@ -15,7 +17,7 @@ Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *Thi
 
 ## What stays on your PC
 
-- **Your history:** sessions, ratings, tasks, parked thoughts, your study log and agent activity, in `%APPDATA%\Pomo\history.db`.
+- **Your history:** sessions, ratings, tasks, parked thoughts, your study log, review cards, urges ridden out and agent activity, in `%APPDATA%\Pomo\history.db`.
 - **App lock and Ultra focus:** Pomo looks only at which app is in front, and keeps the names of the apps you locked.
 - **Your API keys:** encrypted with Windows DPAPI, so only your Windows account can read them. Each key is only ever sent to its own provider.
 - **Coding agent events:** they travel from your agents to Pomo over a local named pipe that only your Windows account can open.

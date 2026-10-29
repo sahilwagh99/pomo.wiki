@@ -1,6 +1,6 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
-## 1.7.0 (next): study coach, app lock and Ultra focus
+## 1.7.0 (October 29, 2026): study coach, app lock and Ultra focus
 
 - **[Ultra focus](Ultra-Focus):** a lightning button beside Pomo. Drag in the apps to block, and Pomo powers up (golden hair, fire in his eyes, a crackling aura, ULTRA FOCUS). Those apps stay blocked, breaks included, until you power down after a 10-second wait. The timer says ULTRA FOCUS while it's on.
 - **[My path](Study-Coach#my-path):** Ask Pomo builds a path of small steps toward one goal, to try for 8 weeks. Today's step becomes your task, sessions count toward it, and Pomo asks if it's done.

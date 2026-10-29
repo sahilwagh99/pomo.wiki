@@ -32,6 +32,14 @@
 
 **A shortcut doesn't work.** Another app may have taken that key combination first. *Settings > Shortcuts* lists any that are *Not working right now*; pick a different combination. Also check that shortcuts are on there.
 
+## App lock and Ultra focus
+
+**A game I locked still opens.** Pomo can't stop a program from starting (that needs administrator rights, which Pomo never asks for), but it puts the game away whenever it comes to the front during a lock. If a desktop shortcut starts a launcher (Riot's, for example), drag in the game's own `.exe` from its install folder too.
+
+**Pomo couldn't tell which program a shortcut starts.** Some shortcuts point at a web link or a launcher Pomo can't trace. Drag in the program's `.exe` from its folder instead, or use *Browse…*.
+
+**How do I leave Ultra focus?** Click the lightning button beside Pomo, wait the 10 seconds, then **Power down**. It stays on across restarts until you do.
+
 ## Coding agents
 
 **Pomo doesn't see my Claude Code session.** Connect it in *Settings > Agents*, then start a new Claude Code session (running ones don't pick up new hooks). Pomo must be running.

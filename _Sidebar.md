@@ -6,6 +6,8 @@
 - [Meet Pomo](Meet-Pomo)
 
 **Features**
+- [Study Coach](Study-Coach)
+- [Ultra Focus](Ultra-Focus)
 - [Focus Helpers](Focus-Helpers)
 - [Rewards](Rewards)
   - [Pomo's room](Rewards#pomos-room)

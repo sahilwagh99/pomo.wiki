@@ -25,7 +25,7 @@ Milestones unlock outfits: **cat ears** at 10 pomodoros, a **flower crown** at 2
 
 ## Daily quests and badges
 
-Each morning Pomo picks three small quests, from the ones that fit how you use it (no agent quests if you don't use coding agents, no early-bird quest after 9). The same three stay all day.
+Each morning Pomo picks three small quests, from the ones that fit how you use it (no agent quests if you don't use coding agents, no study quests without a path or a log, no early-bird quest after 9). The same three stay all day.
 
 | Quest (badge) | Goal |
 |---|---|
@@ -42,6 +42,8 @@ Each morning Pomo picks three small quests, from the ones that fit how you use i
 | Perfect timing | Take a break while a coding agent works |
 | Recharge | Take a long break |
 | Cozy vibes | Finish a focus session with Pomo's focus sounds on |
+| On the path | Finish a step on your [path](Study-Coach#my-path) |
+| In my words | Write your [study log](Study-Coach#study-log) in English |
 
 Each quest you finish earns its badge, and badges count up when you earn them again. Finishing all three in a day earns **Perfect day**. Quests also unlock outfits: a **star clip** at 5 quests, **bunny ears** at 15 and a **strawberry hat** at 30.
 

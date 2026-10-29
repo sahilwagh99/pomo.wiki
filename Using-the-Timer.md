@@ -28,6 +28,7 @@ Switch between them with the style button on the timer, *Timer style* in the rig
 | Music | The now-playing row on the island, or the music badge on the orb |
 | Focus sounds | The headphones button beside Pomo on the island, or on the orb's rim |
 | Taskbar | Hover Pomo's taskbar button for reset, play/pause and skip |
+| Ultra focus | The lightning button beside Pomo on the island, or on the orb's rim (gold while it's on). See [Ultra Focus](Ultra-Focus). |
 | Tray icon | Click to bring the timer back; double-click for the dashboard |
 
 **Pomodoro turns.** Dots show your place in the cycle before the long break, and *3/8 today* tracks your daily goal.
@@ -36,7 +37,7 @@ Switch between them with the style button on the timer, *Timer style* in the rig
 
 ## The right-click menu
 
-Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task, your plan, park a thought, parked thoughts, daily goal, timer style, theme, Pomo's outfit, Pomo's room, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
+Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task, your plan, park a thought, parked thoughts, daily goal, timer style, theme, Pomo's outfit, Pomo's room, Study (today's step, just 10 minutes, my path, study log), Ultra focus, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
 
 ## On the taskbar
 

@@ -1,5 +1,14 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.7.0 (next): study coach, app lock and Ultra focus
+
+- **[Ultra focus](Ultra-Focus):** a lightning button beside Pomo. Drag in the apps to block, and Pomo powers up (golden hair, fire in his eyes, a crackling aura, ULTRA FOCUS). Those apps stay blocked, breaks included, until you power down after a 10-second wait. The timer says ULTRA FOCUS while it's on.
+- **[My path](Study-Coach#my-path):** Ask Pomo builds a path of small steps toward one goal, to try for 8 weeks. Today's step becomes your task, sessions count toward it, and Pomo asks if it's done.
+- **[Start small](Study-Coach#start-small):** "just 10 minutes" sessions, and a morning card with today's step.
+- **[Study log](Study-Coach#study-log):** a few sentences in English a day, with an optional gentle check of your English.
+- **[App lock](Study-Coach#app-lock):** apps you drag in are put away during focus sessions.
+- Two new quests (*On the path*, *In my words*), and path and log cards on the dashboard.
+
 ## 1.6.1 (October 27, 2026): update pop-up, faster dashboard
 
 - **Pomo tells you when an update is out.** It checks GitHub every hour (it was every few hours) and pops up *Pomo 1.6.1 is available* as soon as the update is downloaded and verified. The card waits for your break if you're focusing and for you to come back if you're away, and comes back later if it goes unanswered. With the timer hidden, you get a Windows notification instead: click it to update.

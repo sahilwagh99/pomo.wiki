@@ -3,7 +3,7 @@ Open Settings with the gear button on the timer or *Settings* in the right-click
 | Tab | What you can change |
 |---|---|
 | Timer | Focus, short and long break lengths; long break interval; daily goal; auto-start for breaks and for focus |
-| Focus | Session ratings and length tips, Pomo cheering you on, away detection, the distraction check-in and its list, quiet focus, the break card, "Where was I?" when a break ends, naming sessions after your project (ask, automatically or off), daily quests; the morning card with today's step, the starter session's length, the evening study log; App lock, its apps (dragged in) and strict mode; the learning loop (Curious first, Teach Pomo, review cards), Study with Pomo, and the focus ladder (where it starts and your goal) |
+| Focus | Session ratings and length tips, Pomo cheering you on, away detection, the distraction check-in and its list, quiet focus, the break card, "Where was I?" when a break ends, naming sessions after your project (ask, automatically or off), daily quests; the morning card with today's step, the starter session's length, the evening study log; App lock, its apps (dragged in) and strict mode; the learning loop (Curious first, Teach Pomo, review cards), Study with Pomo, and the focus ladder (where it starts and your goal); the focus wallpaper; your habit rank on the timer, and the evening habit reminder |
 | Alerts | Notifications, pop-up card, sound, volume, repeats, idle reminder |
 | Appearance | Theme, timer style (island or orb), show Pomo, Pomo's outfit, Pomo dressing for what you're doing, tuck the island away when idle, orb size, opacity, fade while focusing, always on top, show task, colors for each mode |
 | Agents | Connect or disconnect Claude Code, Codex CLI and Gemini CLI; suggesting reviews of agent changes; answering permission requests in Pomo and how long to wait; finish notifications; answering Claude's questions; replying when a turn ends (and how long the agent waits); break suggestions for long agent tasks |
@@ -17,8 +17,9 @@ Everything is in `%APPDATA%\Pomo` (paste that into File Explorer's address bar, 
 
 | File or folder | What's in it |
 |---|---|
-| `settings.json` | Your settings, plus quests, badges, your room, your plan, your study path, your locked apps and reviews waiting |
-| `history.db` | Your sessions with their ratings, agent activity, parked thoughts, your study log, review cards, urges ridden out and, if the check-in is on, minutes per app |
+| `settings.json` | Your settings, plus quests, badges, your room, your plan, your study path, your habits, your locked apps and reviews waiting |
+| `history.db` | Your sessions with their ratings, agent activity, parked thoughts, your study log, review cards, urges ridden out, the habits you ticked and, if the check-in is on, minutes per app |
+| `wallpaper.json` | While the focus wallpaper is up: your own wallpaper for each monitor, so it comes back even after a crash |
 | `cache\` | Focus sounds once they're prepared |
 | `updates\` | A downloaded update, until it's installed |
 | `ai_key*.bin` | Your API keys, if you saved any, encrypted for your Windows account |

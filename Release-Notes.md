@@ -1,5 +1,15 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.9.0 (November 15, 2026): your path as a game, habits and ranks
+
+- **[Habit tracker](Habits-and-Ranks):** your habits, each with a monthly goal, ticked off day by day in a month grid like a habit tracker spreadsheet, with each habit's progress and the success rate. Import your habits and goals from an Excel tracker.
+- **[Ranked medals](Habits-and-Ranks#every-day-is-a-ranked-match):** every day is a match against your daily target: +30 for reaching it, +15 for half of it, -30 for less. 150 points a star, five stars a medal, eight medals from Rookie to Eternal.
+- **[Your rank on the timer](Habits-and-Ranks#on-your-timer):** the orb wears your medal with an arc that fills toward your next star; the island shows a small medal, and a rank row when it opens. Tick habits from the right-click menu, get yesterday's result in the morning and a reminder in the evening, and Ask Pomo knows your habits.
+- **[XP and levels](Path-as-a-Game#xp-and-levels):** focus, finished steps, teaching Pomo and review cards earn XP, with levels from Sprout to Legend.
+- **[Skill tree and big picture](Path-as-a-Game#skill-tree):** your path drawn like a game's skill tree, and as a map of how your steps connect.
+- **[Focus wallpaper](Path-as-a-Game#focus-wallpaper):** today's step on your desktop while you focus, and your own wallpaper back after.
+- The website fits phones better.
+
 ## 1.8.0 (October 29, 2026): learn it for real, train your focus
 
 - **[Curious first](Learn-and-Train#curious-first):** when a focus session starts on a step of your path, Pomo asks one intriguing question the step will answer, and you can guess.

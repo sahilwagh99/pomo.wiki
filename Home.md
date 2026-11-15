@@ -8,12 +8,12 @@ Pomo is a cozy Pomodoro timer for Windows, starring Pomo the matcha mochi. It si
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/hero.png" alt="Pomo's island at the top of the screen, with the first-launch card" width="503"></p>
 
-## New in 1.8: learn it for real, train your focus
+## New in 1.9: your path as a game, habits and ranks
 
-- **[Learn it for real](Learn-and-Train#learn-it-for-real):** a curious question before each step of your path, Teach Pomo after it, and review cards that come back over days, so studying turns into understanding and, slowly, interest.
-- **[Train your focus](Learn-and-Train#train-your-focus):** a focus ladder that grows your sessions as you succeed, 90 seconds to ride out the urge to play, and Pomo reading his own book beside you while you study.
+- **[Habits and ranks](Habits-and-Ranks):** track your habits month by month, like a habit tracker spreadsheet (or import them from Excel), and earn a rank for keeping them. Every day is a match: +30 for your daily target, +15 for half of it, -30 for less. Climb eight medals from Rookie to Eternal, worn on your timer.
+- **[Your path as a game](Path-as-a-Game):** focus earns XP and levels, your path becomes a skill tree you climb, the big picture maps how your steps connect, and a focus wallpaper keeps today's step on your desktop while you work.
 
-Also new in 1.7: [Ultra focus](Ultra-Focus), and the [study coach](Study-Coach) with your path, "just 10 minutes", a study log in English and App lock.
+Also new in 1.8: [Learn it for real and Train your focus](Learn-and-Train); and in 1.7: [Ultra focus](Ultra-Focus) and the [study coach](Study-Coach).
 
 ## Find your way around
 
@@ -24,6 +24,8 @@ Also new in 1.7: [Ultra focus](Ultra-Focus), and the [study coach](Study-Coach) 
 | [Meet Pomo](Meet-Pomo) | Pomo's moods, petting and treats, the games, themes and outfits |
 | [Study Coach](Study-Coach) | My path, starting small, the study log in English, and App lock |
 | [Learn and Train](Learn-and-Train) | Curious first, Teach Pomo, review cards, the focus ladder, Ride the urge, Study with Pomo |
+| [Your Path as a Game](Path-as-a-Game) | XP and levels, the skill tree, the big picture and the focus wallpaper |
+| [Habits and Ranks](Habits-and-Ranks) | Your habits month by month, the daily match, the medal ladder, and your rank on the timer |
 | [Ultra Focus](Ultra-Focus) | Pomo powers up and your distractions stay blocked until you power down |
 | [Focus Helpers](Focus-Helpers) | Session ratings, the distraction check-in, "Where was I?", parked thoughts, Breathe, focus sounds, music |
 | [Rewards](Rewards) | The focus garden, daily quests and badges, Pomo's room, and every unlock |

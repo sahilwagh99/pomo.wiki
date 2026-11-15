@@ -4,12 +4,13 @@ Pomo has no account, no server and no analytics. Your history stays on your PC. 
 
 | When | Sent to | What |
 |---|---|---|
-| You ask Ask Pomo something | The AI provider you picked (Anthropic, OpenAI, Google, xAI or OpenRouter) | Your question, plus a short summary: timer state, focus stats, task names, your plan, parked thoughts, how sessions felt, your focus score, and agent activity (project names, prompts and tool counts) |
+| You ask Ask Pomo something | The AI provider you picked (Anthropic, OpenAI, Google, xAI or OpenRouter) | Your question, plus a short summary: timer state, focus stats, task names, your plan, parked thoughts, how sessions felt, your focus score, your habit rank and today's habits (their names, and which are done), and agent activity (project names, prompts and tool counts) |
 | You check or load models for a key | That provider | Your key, to check it (a free call that uses no tokens) |
 | You talk to Pomo with OpenAI or Gemini picked | OpenAI or Google | The recording of what you said |
 | You ask Pomo to check your study log's English | The AI provider you picked | That entry of your log |
 | A focus session starts on a step of your path, with the learning loop on | The AI provider you picked | Your goal, the milestone and the step's name, to ask a curious question |
 | You teach Pomo a step | The AI provider you picked | Your goal, the milestone and the step's name, and what you write; then what you taught, to make review cards |
+| You draw the big picture of your path | The AI provider you picked | Your goal, and your milestones' and steps' names |
 | Every hour, with updates on | GitHub's public API | A request for the latest release. Nothing about you is sent. |
 | An update is ready | GitHub | The installer download |
 
@@ -18,6 +19,8 @@ Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *Thi
 ## What stays on your PC
 
 - **Your history:** sessions, ratings, tasks, parked thoughts, your study log, review cards, urges ridden out and agent activity, in `%APPDATA%\Pomo\history.db`.
+- **Your habits:** their names, goals and ticks, in `settings.json` and `history.db`.
+- **The focus wallpaper:** drawn on your PC. Pomo notes your own wallpaper in `wallpaper.json` to put it back.
 - **App lock and Ultra focus:** Pomo looks only at which app is in front, and keeps the names of the apps you locked.
 - **Your API keys:** encrypted with Windows DPAPI, so only your Windows account can read them. Each key is only ever sent to its own provider.
 - **Coding agent events:** they travel from your agents to Pomo over a local named pipe that only your Windows account can open.

@@ -33,7 +33,7 @@ It runs the tests, then writes `dist\Pomo-Setup.exe` (the installer) and `dist\P
 The workflow in `.github/workflows/release.yml` builds on every push. A version tag also publishes a GitHub Release:
 
 1. Bump `APP_VERSION` in `pomodoro/__init__.py` and commit.
-2. Tag and push the tag: `git tag v1.7.0` then `git push origin v1.7.0`.
+2. Tag and push the tag: `git tag v1.9.0` then `git push origin v1.9.0`.
 3. GitHub Actions attaches `Pomo-Setup.exe`, `Pomo-Setup.exe.sha256` and `Pomo-portable.zip` to the release. Installed copies of Pomo find it within an hour, verify the installer against the checksum and offer the one-click update.
 
 ## How it fits together
@@ -51,6 +51,8 @@ The workflow in `.github/workflows/release.yml` builds on every push. A version 
 | Keys | `keystore.py` encrypts them with Windows DPAPI |
 | Updates | `updater.py` asks GitHub's API for the latest release, downloads and verifies the installer, and runs it silently (`installer/Pomo.iss`) |
 | Rewards | `garden.py` (the tree and outfit unlocks), `quests.py` (quests and badges), `room.py` (Pomo's room) |
+| Study | `studypath.py` (your path), `learnloop.py` (the learning loop and focus ladder), `skills.py` (XP, levels and the big picture) and their windows; `wallpaper.py` swaps the desktop wallpaper through Windows' `IDesktopWallpaper` on a worker thread |
+| Habits | `habits.py` (habits, the daily match, the rank ladder, the month view, Excel import with the standard library), `medals.py` (the medals, the arc and the bar), `habit_window.py`; ticks and settled days in `history.db` |
 
 The README has the [full project layout](https://github.com/sahilwagh99/pomo#project-layout), file by file.
 

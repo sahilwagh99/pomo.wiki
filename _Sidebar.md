@@ -8,6 +8,8 @@
 **Features**
 - [Study Coach](Study-Coach)
 - [Learn and Train](Learn-and-Train)
+- [Your Path as a Game](Path-as-a-Game)
+- [Habits and Ranks](Habits-and-Ranks)
 - [Ultra Focus](Ultra-Focus)
 - [Focus Helpers](Focus-Helpers)
 - [Rewards](Rewards)

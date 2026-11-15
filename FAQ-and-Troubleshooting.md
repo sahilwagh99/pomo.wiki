@@ -48,6 +48,16 @@
 
 **Where are my review cards?** In *Study > Review cards* in the right-click menu. Cards only show on the days they're due; the morning card and the dashboard tell you how many.
 
+## Habits and ranks
+
+**My rank went down, but I did my habits.** A day counts from your ticks, at midnight. Forgot to tick something? Tick it today: yesterday stays open. Days before that are final. A day without ticks counts as less than half your target, even if Pomo wasn't running.
+
+**How is my daily target worked out?** It's what your monthly goals add up to per day, rounded down: the total of your goals divided by the days in the month. Set your own number in **Edit habits**. See [Habits and Ranks](Habits-and-Ranks#every-day-is-a-ranked-match).
+
+**Can I bring my habits over from Excel?** Yes: **Import from Excel…** in the habit tracker reads the HABIT and GOAL columns. Your ticks stay in the spreadsheet; your rank counts from the day you add a habit.
+
+**I don't want the medal on my timer.** Turn it off with *Habits* in *Settings > Focus*. The tracker keeps working.
+
 ## Coding agents
 
 **Pomo doesn't see my Claude Code session.** Connect it in *Settings > Agents*, then start a new Claude Code session (running ones don't pick up new hooks). Pomo must be running.

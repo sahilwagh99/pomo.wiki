@@ -6,6 +6,8 @@
 
 **Windows says "Windows protected your PC".** The installer isn't code-signed, so SmartScreen warns about it. Click **More info**, then **Run anyway**. Only download Pomo from the [Releases page](https://github.com/sahilwagh99/pomo/releases). Each release has a `Pomo-Setup.exe.sha256` file; compare it with `Get-FileHash Pomo-Setup.exe` in PowerShell if you want to be sure.
 
+**Smart App Control blocks Pomo.** Smart App Control (Windows 11) only runs apps Microsoft already knows or that are signed by a verified publisher, and it has no per-app exceptions. Pomo's releases aren't signed yet, and each update is new files Microsoft hasn't seen, so it can block them. Signing and a Microsoft Store version are on the way; until then, keep Smart App Control on and watch the [Releases page](https://github.com/sahilwagh99/pomo/releases) for a signed release. Your history and settings are kept when you install it.
+
 **My antivirus flagged it.** Unsigned apps packaged with PyInstaller are sometimes flagged by mistake. Check the checksum as above, then allow it in your antivirus.
 
 **Where did the timer go?** Click Pomo's tray icon (it may be in the hidden icons under the **^**), or press **Ctrl+Alt+Shift+H**. If the orb ended up off-screen, click **Move timer to the bottom-right corner** in *Settings > General*.
@@ -47,6 +49,16 @@
 **My focus length keeps changing.** That's the [focus ladder](Learn-and-Train#focus-ladder): it sets your focus length and moves it 5 minutes at a time. Turn it off in *Settings > Focus* to pick your own length again.
 
 **Where are my review cards?** In *Study > Review cards* in the right-click menu. Cards only show on the days they're due; the morning card and the dashboard tell you how many.
+
+## Notes and sticky notes
+
+**Where are my notes?** In *Documents\Pomo Notes*, as plain `.md` files, unless you picked another folder with **Change…** in the notes window. Deleted notes go to its *.trash* folder.
+
+**Can I use my Obsidian vault?** Yes: click **Change…** in the notes window and pick the vault's folder. Pomo skips Obsidian's `.obsidian` folder and writes links the way Obsidian reads them.
+
+**My sticky notes didn't come back after a restart.** They come back when Pomo starts, so turn on *Run on startup* in the right-click menu. Hidden notes (×) stay hidden until *Show all*.
+
+**A reminder didn't go off.** Pomo has to be running at that time. If it wasn't, the reminder goes off as missed the next time Pomo starts.
 
 ## Habits and ranks
 

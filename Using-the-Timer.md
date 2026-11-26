@@ -8,7 +8,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/island.png" alt="The island: compact while a session runs, and open on hover with the buttons and an agent status line" width="503"></p>
 
-**The orb** floats in the bottom-right corner, just above the taskbar. Drag it anywhere. Hover it for the buttons: dashboard, Ask Pomo, timer style and settings along the top, and play, reset and skip below the time.
+**The orb** floats in the bottom-right corner, just above the taskbar. Drag it anywhere. Hover it for the buttons: dashboard, Ask Pomo, notes, timer style and settings along the top, sticky notes on the rim, and play, reset and skip below the time.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/orb.png" alt="The orb while focusing, on hover with its buttons, and when a session ends" width="760"></p>
 
@@ -22,7 +22,8 @@ Switch between them with the style button on the timer, *Timer style* in the rig
 | Reset / skip | The buttons next to play, or **R** / **S** |
 | Edit the time | Double-click the time and type `30`, `45:00` or `1:30:00`. When the timer is idle, whole minutes become the new default for that mode. While it runs, this changes the time left. |
 | Nudge the time | Scroll over the timer: 1 minute per notch (Shift or Ctrl: 5 minutes), or **Up** / **Down** |
-| Dashboard, Ask Pomo, timer style, settings | The small buttons along the top of the timer (hover to see them) |
+| Dashboard, Ask Pomo, notes, timer style, settings | The small buttons along the top of the timer (hover to see them) |
+| Sticky notes | The sticky-note button beside Pomo on the island, or on the orb's rim |
 | Move it | Drag the orb anywhere. The island stays at the top center. |
 | Play | Poke, pet or double-click Pomo; click the dango to feed a treat or the petal for the games |
 | Music | The now-playing row on the island, or the music badge on the orb |
@@ -37,7 +38,7 @@ Switch between them with the style button on the timer, *Timer style* in the rig
 
 ## The right-click menu
 
-Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task, your plan, park a thought, parked thoughts, daily goal, timer style, theme, Pomo's outfit, Pomo's room, Study (today's step, just 10 minutes, my path, study log, Teach Pomo, review cards, ride the urge), Ultra focus, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
+Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task (and its note), your plan, park a thought, parked thoughts, notes (open notes, today's note, notes for your task and today's step), sticky notes (new, show all, hide all, reminders coming up), daily goal, timer style, theme, Pomo's outfit, Pomo's room, Study (today's step, just 10 minutes, my path, study log, Teach Pomo, review cards, ride the urge), Ultra focus, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
 
 ## On the taskbar
 

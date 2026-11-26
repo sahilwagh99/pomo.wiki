@@ -8,7 +8,15 @@ Pomo is a cozy Pomodoro timer for Windows, starring Pomo the matcha mochi. It si
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/hero.png" alt="Pomo's island at the top of the screen, with the first-launch card" width="503"></p>
 
-## New in 1.9: your path as a game, habits and ranks
+## New in 1.10: notes and sticky notes
+
+- **[Notes](Notes-and-Sticky-Notes#notes):** Markdown notes that format as you type, linked with `[[double brackets]]`, with backlinks, #tags, search and a graph of how they connect. They're plain files in a folder Obsidian opens too, with a note for each study step and task, and a daily note Pomo fills with your focus sessions.
+- **[Sticky notes](Notes-and-Sticky-Notes#sticky-notes):** as many as you like, anywhere on your screen, in your theme's colors, with bullets, checklists and strikethrough. Set one to remind you at 6 PM and it bounces to the front while Pomo hops and tells you.
+- **Four new themes:** Lemon and Sky (light), Forest and Rosewood (dark).
+
+Also new in 1.9: [habits and ranks](Habits-and-Ranks) and [your path as a game](Path-as-a-Game).
+
+## Earlier highlights
 
 - **[Habits and ranks](Habits-and-Ranks):** track your habits month by month, like a habit tracker spreadsheet (or import them from Excel), and earn a rank for keeping them. Every day is a match: +30 for your daily target, +15 for half of it, -30 for less. Climb eight medals from Rookie to Eternal, worn on your timer.
 - **[Your path as a game](Path-as-a-Game):** focus earns XP and levels, your path becomes a skill tree you climb, the big picture maps how your steps connect, and a focus wallpaper keeps today's step on your desktop while you work.
@@ -25,6 +33,7 @@ Also new in 1.8: [Learn it for real and Train your focus](Learn-and-Train); and 
 | [Study Coach](Study-Coach) | My path, starting small, the study log in English, and App lock |
 | [Learn and Train](Learn-and-Train) | Curious first, Teach Pomo, review cards, the focus ladder, Ride the urge, Study with Pomo |
 | [Your Path as a Game](Path-as-a-Game) | XP and levels, the skill tree, the big picture and the focus wallpaper |
+| [Notes and Sticky Notes](Notes-and-Sticky-Notes) | Linked Markdown notes with a graph, study and daily notes, and sticky notes with checklists and reminders |
 | [Habits and Ranks](Habits-and-Ranks) | Your habits month by month, the daily match, the medal ladder, and your rank on the timer |
 | [Ultra Focus](Ultra-Focus) | Pomo powers up and your distractions stay blocked until you power down |
 | [Focus Helpers](Focus-Helpers) | Session ratings, the distraction check-in, "Where was I?", parked thoughts, Breathe, focus sounds, music |

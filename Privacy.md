@@ -20,6 +20,8 @@ Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *Thi
 
 - **Your history:** sessions, ratings, tasks, parked thoughts, your study log, review cards, urges ridden out and agent activity, in `%APPDATA%\Pomo\history.db`.
 - **Your habits:** their names, goals and ticks, in `settings.json` and `history.db`.
+- **Your notes:** Markdown files in your notes folder (*Documents\Pomo Notes* unless you chose another). Pomo never sends them anywhere.
+- **Your sticky notes:** their text, colors, places and reminders, in `%APPDATA%\Pomo\stickies.json`.
 - **The focus wallpaper:** drawn on your PC. Pomo notes your own wallpaper in `wallpaper.json` to put it back.
 - **App lock and Ultra focus:** Pomo looks only at which app is in front, and keeps the names of the apps you locked.
 - **Your API keys:** encrypted with Windows DPAPI, so only your Windows account can read them. Each key is only ever sent to its own provider.
@@ -32,4 +34,4 @@ Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *Thi
 
 ## Deleting your data
 
-*Clear history* in *Settings > General* deletes your sessions. Remove a saved key in *Settings > AI*. To remove everything, quit Pomo and delete `%APPDATA%\Pomo`. Uninstalling asks whether to keep your history.
+*Clear history* in *Settings > General* deletes your sessions. Remove a saved key in *Settings > AI*. To remove everything, quit Pomo and delete `%APPDATA%\Pomo`. Uninstalling asks whether to keep your history. Your notes folder is yours: uninstalling never touches it.

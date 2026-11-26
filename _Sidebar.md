@@ -10,6 +10,7 @@
 - [Learn and Train](Learn-and-Train)
 - [Your Path as a Game](Path-as-a-Game)
 - [Habits and Ranks](Habits-and-Ranks)
+- [Notes and Sticky Notes](Notes-and-Sticky-Notes)
 - [Ultra Focus](Ultra-Focus)
 - [Focus Helpers](Focus-Helpers)
 - [Rewards](Rewards)

@@ -1,5 +1,16 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.10.0 (November 26, 2026): notes and sticky notes
+
+- **[Notes](Notes-and-Sticky-Notes#notes):** Markdown notes in a folder (Documents\Pomo Notes, or any folder, an Obsidian vault included) that format as you type, with `[[links]]` and suggestions, *Linked from* and *Links to*, #tags, search, and renaming that fixes links.
+- **[Graph](Notes-and-Sticky-Notes#graph):** your notes as bubbles and your links as lines, with Pomo on the note you have open.
+- **[Study notes and a daily note](Notes-and-Sticky-Notes#study-notes):** a note for each step of your path and each task, and a daily note with the day's focus sessions and parked thoughts.
+- **[Sticky notes](Notes-and-Sticky-Notes#sticky-notes):** anywhere on your screen, in your theme's colors, with bullets, checklists, strikethrough and bold. They come back after a restart, and the first one offers to start Pomo with Windows.
+- **[Reminders](Notes-and-Sticky-Notes#reminders):** a sticky note can remind you at a time you pick: it bounces to the front, and Pomo hops and tells you.
+- **On the timer:** a notes button along the top, and a sticky-note button beside Pomo (on the orb's rim).
+- **[Themes](Meet-Pomo#themes):** Lemon, Sky, Forest and Rosewood, twelve in all.
+- **For Smart App Control:** the build can now be code-signed, and a Microsoft Store package is on the way (see [FAQ](FAQ-and-Troubleshooting#general)).
+
 ## 1.9.0 (November 15, 2026): your path as a game, habits and ranks
 
 - **[Habit tracker](Habits-and-Ranks):** your habits, each with a monthly goal, ticked off day by day in a month grid like a habit tracker spreadsheet, with each habit's progress and the success rate. Import your habits and goals from an Excel tracker.

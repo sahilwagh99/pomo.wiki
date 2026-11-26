@@ -34,9 +34,9 @@ Playing a game on a break counts toward the *Playtime* [quest](Rewards#daily-que
 
 ## Themes
 
-Pick a theme in *Settings > Appearance* or from the right-click menu: **Matcha** (the default), **Sakura**, **Lavender**, **Peach** and **Mint** are light; **Cocoa**, **Blueberry** and **Plum** are dark.
+Pick a theme in *Settings > Appearance* or from the right-click menu: **Matcha** (the default), **Sakura**, **Lavender**, **Peach**, **Mint**, **Lemon** and **Sky** are light; **Cocoa**, **Blueberry**, **Plum**, **Forest** and **Rosewood** are dark.
 
-<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/themes.png" alt="The orb in all eight themes" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/themes.png" alt="The orb in all twelve themes" width="100%"></p>
 
 ## Outfits
 

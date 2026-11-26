@@ -28,12 +28,20 @@ Install [Inno Setup 6](https://jrsoftware.org/isinfo.php) (`winget install JRSof
 
 It runs the tests, then writes `dist\Pomo-Setup.exe` (the installer) and `dist\Pomo-portable.zip` (the portable build).
 
+## Sign the build
+
+Smart App Control blocks unsigned binaries it doesn't recognise. With a code signing certificate set up, `build.bat` signs every `.exe`, `.dll` and `.pyd` in `dist\Pomo` that isn't signed yet, then Inno Setup signs the uninstaller and the installer. Set `POMO_SIGN_CERT_SHA1` (a certificate in your Windows store, used with signtool) or `POMO_SIGN_COMMAND` (any command that signs one file, with `{file}` for its path). Without either, the build is unsigned and says so. Details are in `tools/sign.py`.
+
+## The Microsoft Store package
+
+After `build.bat`, `python tools\make_msix.py` writes the package layout to `dist\msix\` and, with the Windows SDK installed, `dist\Pomo.msix`. Set `POMO_STORE_NAME`, `POMO_STORE_PUBLISHER` and `POMO_STORE_PUBLISHER_NAME` from Partner Center's *Product identity* page for a Store build. Packaged, Pomo leaves updates to the Store, starts with Windows through the package's startup task, and points agent hooks at its `pomo.exe` alias.
+
 ## Publish a release
 
 The workflow in `.github/workflows/release.yml` builds on every push. A version tag also publishes a GitHub Release:
 
 1. Bump `APP_VERSION` in `pomodoro/__init__.py` and commit.
-2. Tag and push the tag: `git tag v1.9.0` then `git push origin v1.9.0`.
+2. Tag and push the tag: `git tag v1.10.0` then `git push origin v1.10.0`.
 3. GitHub Actions attaches `Pomo-Setup.exe`, `Pomo-Setup.exe.sha256` and `Pomo-portable.zip` to the release. Installed copies of Pomo find it within an hour, verify the installer against the checksum and offer the one-click update.
 
 ## How it fits together
@@ -52,6 +60,8 @@ The workflow in `.github/workflows/release.yml` builds on every push. A version 
 | Updates | `updater.py` asks GitHub's API for the latest release, downloads and verifies the installer, and runs it silently (`installer/Pomo.iss`) |
 | Rewards | `garden.py` (the tree and outfit unlocks), `quests.py` (quests and badges), `room.py` (Pomo's room) |
 | Study | `studypath.py` (your path), `learnloop.py` (the learning loop and focus ladder), `skills.py` (XP, levels and the big picture) and their windows; `wallpaper.py` swaps the desktop wallpaper through Windows' `IDesktopWallpaper` on a worker thread |
+| Notes | `notes.py` (the vault on disk: links, tags, backlinks, search, renaming, the daily note) and `notes_window.py` (the Markdown editor, the side panels and the graph) |
+| Sticky notes | `stickies.py`: each note is a small frameless window; text is kept as Markdown in `stickies.json`, with places, colors and reminders |
 | Habits | `habits.py` (habits, the daily match, the rank ladder, the month view, Excel import with the standard library), `medals.py` (the medals, the arc and the bar), `habit_window.py`; ticks and settled days in `history.db` |
 
 The README has the [full project layout](https://github.com/sahilwagh99/pomo#project-layout), file by file.

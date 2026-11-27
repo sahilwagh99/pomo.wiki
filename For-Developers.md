@@ -41,7 +41,7 @@ After `build.bat`, `python tools\make_msix.py` writes the package layout to `dis
 The workflow in `.github/workflows/release.yml` builds on every push. A version tag also publishes a GitHub Release:
 
 1. Bump `APP_VERSION` in `pomodoro/__init__.py` and commit.
-2. Tag and push the tag: `git tag v1.10.0` then `git push origin v1.10.0`.
+2. Tag and push the tag: `git tag v1.11.0` then `git push origin v1.11.0`.
 3. GitHub Actions attaches `Pomo-Setup.exe`, `Pomo-Setup.exe.sha256` and `Pomo-portable.zip` to the release. Installed copies of Pomo find it within an hour, verify the installer against the checksum and offer the one-click update.
 
 ## How it fits together
@@ -61,6 +61,8 @@ The workflow in `.github/workflows/release.yml` builds on every push. A version 
 | Rewards | `garden.py` (the tree and outfit unlocks), `quests.py` (quests and badges), `room.py` (Pomo's room) |
 | Study | `studypath.py` (your path), `learnloop.py` (the learning loop and focus ladder), `skills.py` (XP, levels and the big picture) and their windows; `wallpaper.py` swaps the desktop wallpaper through Windows' `IDesktopWallpaper` on a worker thread |
 | Notes | `notes.py` (the vault on disk: links, tags, backlinks, search, renaming, the daily note) and `notes_window.py` (the Markdown editor, the side panels and the graph) |
+| Panel | `panel.py` (the window, tabs and card building blocks), `panel_home.py` (Home and the list of tabs), `panel_pages.py`, `panel_calendar.py`, `panel_desk.py`, `panel_system.py`, `panel_gaming.py`; `system.py` (Core Audio, IPolicyConfig, WMI and WinRT through ctypes), `weather.py` (Open-Meteo) |
+| Gaming mode | `gaming.py` (when it's on, and drawing the readout), `gamedetect.py` (what's in front, and whether it's a game), `telemetry.py` (a worker thread reading PDH counters, D3DKMT, RivaTuner's and HWiNFO's shared memory, and PresentMon). `build.bat` fetches PresentMon with `tools/fetch_presentmon.py`, checking its hash |
 | Sticky notes | `stickies.py`: each note is a small frameless window; text is kept as Markdown in `stickies.json`, with places, colors and reminders |
 | Habits | `habits.py` (habits, the daily match, the rank ladder, the month view, Excel import with the standard library), `medals.py` (the medals, the arc and the bar), `habit_window.py`; ticks and settled days in `history.db` |
 

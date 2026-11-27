@@ -11,6 +11,7 @@ Pomo has no account, no server and no analytics. Your history stays on your PC. 
 | A focus session starts on a step of your path, with the learning loop on | The AI provider you picked | Your goal, the milestone and the step's name, to ask a curious question |
 | You teach Pomo a step | The AI provider you picked | Your goal, the milestone and the step's name, and what you write; then what you taught, to make review cards |
 | You draw the big picture of your path | The AI provider you picked | Your goal, and your milestones' and steps' names |
+| You set a city for the weather (the panel's Calendar tab) | Open-Meteo | The name you typed, once, to find the place; then its latitude and longitude about every half hour, for the weather |
 | Every hour, with updates on | GitHub's public API | A request for the latest release. Nothing about you is sent. |
 | An update is ready | GitHub | The installer download |
 
@@ -22,6 +23,9 @@ Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *Thi
 - **Your habits:** their names, goals and ticks, in `settings.json` and `history.db`.
 - **Your notes:** Markdown files in your notes folder (*Documents\Pomo Notes* unless you chose another). Pomo never sends them anywhere.
 - **Your sticky notes:** their text, colors, places and reminders, in `%APPDATA%\Pomo\stickies.json`.
+- **What you copy** (the panel's Clipboard tab): in memory only, never written to disk, gone when Pomo quits; skipped for anything a password manager marks private.
+- **The Shelf's files, the Launcher's apps and your weather city:** their paths and the city, in `settings.json`.
+- **Gaming mode's readings** (what's in front, CPU and GPU use and temperatures, memory, FPS): read on your PC, never saved or sent.
 - **The focus wallpaper:** drawn on your PC. Pomo notes your own wallpaper in `wallpaper.json` to put it back.
 - **App lock and Ultra focus:** Pomo looks only at which app is in front, and keeps the names of the apps you locked.
 - **Your API keys:** encrypted with Windows DPAPI, so only your Windows account can read them. Each key is only ever sent to its own provider.

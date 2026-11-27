@@ -9,7 +9,7 @@ Open Settings with the gear button on the timer or *Settings* in the right-click
 | Agents | Connect or disconnect Claude Code, Codex CLI and Gemini CLI; suggesting reviews of agent changes; answering permission requests in Pomo and how long to wait; finish notifications; answering Claude's questions; replying when a turn ends (and how long the agent waits); break suggestions for long agent tasks |
 | AI | Provider and model for Ask Pomo; your key for each provider (save, check, remove); load your models; when to offer the day review; who hears you when you talk to Pomo; reading replies aloud and the voice |
 | Shortcuts | Global shortcuts on or off, and each key combination (including the talk shortcut) |
-| General | Run Pomo on startup; updates (on or off, check now, update now); Pomo on the taskbar; focus sounds (which one, volume, only while focusing); music controls, Pomo listening along, music following the timer; move the timer to the bottom-right corner; open the data folder; export CSV; clear history |
+| General | Run Pomo on startup; updates (on or off, check now, update now); Pomo on the taskbar; [the panel](The-Panel), remembering what you copy for its Clipboard tab; switching to [gaming mode](Gaming-Mode) when you play; focus sounds (which one, volume, only while focusing); music controls, Pomo listening along, music following the timer; move the timer to the bottom-right corner; open the data folder; export CSV; clear history |
 
 ## Where your data lives
 

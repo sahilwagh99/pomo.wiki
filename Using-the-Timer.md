@@ -3,7 +3,7 @@
 **The island** (the default) hangs from the top edge of your screen.
 
 - While a session runs, it's a small pill with a mini Pomo and the countdown.
-- Hover it and it opens up with the controls, the buttons, a progress bar and what your agents are doing.
+- Rest the mouse on it (or click it) and [the panel](The-Panel) drops down, with the timer, its controls and much more. With the panel turned off in *Settings > General*, hovering opens the island up the classic way, with the controls, the buttons, a progress bar and what your agents are doing.
 - When nothing is running it stays put. Turn on *Tuck the island away when idle* in *Settings > Appearance* to shrink it to a thin sliver instead; hover the top edge of the screen to bring it back.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/island.png" alt="The island: compact while a session runs, and open on hover with the buttons and an agent status line" width="503"></p>
@@ -38,7 +38,7 @@ Switch between them with the style button on the timer, *Timer style* in the rig
 
 ## The right-click menu
 
-Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task (and its note), your plan, park a thought, parked thoughts, notes (open notes, today's note, notes for your task and today's step), sticky notes (new, show all, hide all, reminders coming up), daily goal, timer style, theme, Pomo's outfit, Pomo's room, Study (today's step, just 10 minutes, my path, study log, Teach Pomo, review cards, ride the urge), Ultra focus, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
+Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task (and its note), your plan, park a thought, parked thoughts, notes (open notes, today's note, notes for your task and today's step), sticky notes (new, show all, hide all, reminders coming up), open the panel, gaming mode, daily goal, timer style, theme, Pomo's outfit, Pomo's room, Study (today's step, just 10 minutes, my path, study log, Teach Pomo, review cards, ride the urge), Ultra focus, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
 
 ## On the taskbar
 

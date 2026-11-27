@@ -8,6 +8,13 @@ Pomo is a cozy Pomodoro timer for Windows, starring Pomo the matcha mochi. It si
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/hero.png" alt="Pomo's island at the top of the screen, with the first-launch card" width="503"></p>
 
+## New in 1.11: the panel and gaming mode
+
+- **[The panel](The-Panel):** rest on the island (or click the orb) and a wide panel drops down with tabs for the timer, notes, music, your coding agents, habits, a calendar with the weather, system controls (volume, speakers, brightness, Bluetooth), clipboard history, a shelf for files, an app launcher and recent documents.
+- **[Gaming mode](Gaming-Mode):** with a game in front, the timer turns into FPS, GPU and CPU use and temperatures, and memory. No timers while you play, and never during a focus session.
+
+Also new in 1.10: [notes and sticky notes](Notes-and-Sticky-Notes), and four new themes.
+
 ## New in 1.10: notes and sticky notes
 
 - **[Notes](Notes-and-Sticky-Notes#notes):** Markdown notes that format as you type, linked with `[[double brackets]]`, with backlinks, #tags, search and a graph of how they connect. They're plain files in a folder Obsidian opens too, with a note for each study step and task, and a daily note Pomo fills with your focus sessions.
@@ -33,6 +40,8 @@ Also new in 1.8: [Learn it for real and Train your focus](Learn-and-Train); and 
 | [Study Coach](Study-Coach) | My path, starting small, the study log in English, and App lock |
 | [Learn and Train](Learn-and-Train) | Curious first, Teach Pomo, review cards, the focus ladder, Ride the urge, Study with Pomo |
 | [Your Path as a Game](Path-as-a-Game) | XP and levels, the skill tree, the big picture and the focus wallpaper |
+| [The Panel](The-Panel) | The drop-down panel and its thirteen tabs: timer, notes, music, agents, habits, calendar and weather, gaming, system, clipboard, shelf, launcher, docs |
+| [Gaming Mode](Gaming-Mode) | The timer as a telemetry readout while you play: FPS, GPU, CPU, temperatures |
 | [Notes and Sticky Notes](Notes-and-Sticky-Notes) | Linked Markdown notes with a graph, study and daily notes, and sticky notes with checklists and reminders |
 | [Habits and Ranks](Habits-and-Ranks) | Your habits month by month, the daily match, the medal ladder, and your rank on the timer |
 | [Ultra Focus](Ultra-Focus) | Pomo powers up and your distractions stay blocked until you power down |

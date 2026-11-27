@@ -50,6 +50,16 @@
 
 **Where are my review cards?** In *Study > Review cards* in the right-click menu. Cards only show on the days they're due; the morning card and the dashboard tell you how many.
 
+## The panel and gaming mode
+
+**The panel opens when I just pass the island.** It waits for the mouse to rest there a moment. If it still gets in your way, turn off *Open the panel from the timer* in *Settings > General*.
+
+**Gaming mode didn't start.** It waits a few seconds, and never starts during a focus session. A game outside the usual launcher folders that runs in a window may not be recognised: click *Gaming mode now* on the panel's Gaming tab. An app that isn't a game keeps switching it on? Click *Not a game* there.
+
+**No FPS.** Run RivaTuner Statistics Server (it comes with MSI Afterburner), or click *Turn on FPS* on the Gaming tab once and sign out and back in. See [Gaming Mode](Gaming-Mode#turn-on-fps).
+
+**No CPU temperature.** Windows doesn't share it with apps on most PCs. Run HWiNFO with *Shared Memory Support* on, and Pomo reads it from there.
+
 ## Notes and sticky notes
 
 **Where are my notes?** In *Documents\Pomo Notes*, as plain `.md` files, unless you picked another folder with **Change…** in the notes window. Deleted notes go to its *.trash* folder.

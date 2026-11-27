@@ -1,5 +1,14 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.11.0 (November 28, 2026): the panel, and gaming mode
+
+- **[The panel](The-Panel):** rest on the island (or click the orb) and a wide panel drops down with thirteen tabs of cards, quick buttons (Ultra focus, a sticky note, pin, dashboard, settings) and the date and time.
+- **[Home](The-Panel#the-tabs):** the timer with Pomo, the clock and today's weather (from Open-Meteo, once you set a city), quick controls and a quick note that goes into today's daily note.
+- **[System controls](The-Panel#the-tabs):** volume and mute, which speakers play, brightness, paired Bluetooth devices, lock, screenshot and mic mute.
+- **[Desk tools](The-Panel#good-to-know):** clipboard history (in memory only), a shelf for files you drag in and out, an app launcher and your recent documents.
+- **[Calendar](The-Panel#the-tabs):** your month tinted by how much you focused, with each day's sessions, reminders and daily note.
+- **[Gaming mode](Gaming-Mode):** with a game in front, the timer shows FPS, GPU and CPU use and temperatures and memory instead; the Gaming tab charts the last minute. FPS from RivaTuner, or from Intel's PresentMon after a one-time permission.
+
 ## 1.10.0 (November 26, 2026): notes and sticky notes
 
 - **[Notes](Notes-and-Sticky-Notes#notes):** Markdown notes in a folder (Documents\Pomo Notes, or any folder, an Obsidian vault included) that format as you type, with `[[links]]` and suggestions, *Linked from* and *Links to*, #tags, search, and renaming that fixes links.

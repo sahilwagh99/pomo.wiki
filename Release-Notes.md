@@ -1,5 +1,10 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.11.1 (November 28, 2026): the panel, smoother
+
+- **[The panel](The-Panel)** now grows out of the island's pill (or the orb) with a little spring, and tucks back into it when it closes.
+- It no longer covers what it opens: Ultra focus, sticky notes, dialogs like *Turn on FPS* and *Add apps*, session cards, and apps from the Launcher and Docs all open with the panel out of the way.
+
 ## 1.11.0 (November 28, 2026): the panel, and gaming mode
 
 - **[The panel](The-Panel):** rest on the island (or click the orb) and a wide panel drops down with thirteen tabs of cards, quick buttons (Ultra focus, a sticky note, pin, dashboard, settings) and the date and time.

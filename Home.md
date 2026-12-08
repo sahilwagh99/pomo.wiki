@@ -36,7 +36,7 @@ Also new in 1.8: [Learn it for real and Train your focus](Learn-and-Train); and 
 |---|---|
 | [Getting Started](Getting-Started) | Install, the first launch, updating, uninstalling, coming from FocusOrb |
 | [Using the Timer](Using-the-Timer) | The island and the orb, controls, the taskbar button, shortcuts, the right-click menu |
-| [Meet Pomo](Meet-Pomo) | Pomo's moods, petting and treats, the games, themes and outfits |
+| [Meet Pomo](Meet-Pomo) | Pomo's moods, petting and treats, the games (Typing Race too), themes and outfits |
 | [Study Coach](Study-Coach) | My path, starting small, the study log in English, and App lock |
 | [Learn and Train](Learn-and-Train) | Curious first, Teach Pomo, review cards, the focus ladder, Ride the urge, Study with Pomo |
 | [Your Path as a Game](Path-as-a-Game) | XP and levels, the skill tree, the big picture and the focus wallpaper |

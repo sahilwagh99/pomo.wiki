@@ -1,5 +1,10 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.13.0 (December 8, 2026): Typing Race, and a Pomo who feels alive
+
+- **[Typing Race](Meet-Pomo#games):** a fourth break game, for typing and English. Type everyday English sentences or useful words while Pomo races a ghost at your best pace. Each race saves your speed and accuracy, shows the words to practice, and compares your last 10 races with the 10 before.
+- **[Pomo comes alive](Meet-Pomo#moods):** he watches your cursor and leans toward it, breathes in a natural rhythm, sighs, stretches and yawns, gives a slow blink when your cursor rests on him, and reacts to where you poke him: a boop, a giggle, a bonk or a tumble to the side.
+
 ## 1.12.0 (December 8, 2026): a calm wallpaper, and sessions that flow on
 
 - **[Focus wallpaper](Path-as-a-Game#focus-wallpaper):** now a quiet landscape in your theme's colors, a soft dawn or a moonlit night, with no words and no Pomo on it.

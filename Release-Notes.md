@@ -1,5 +1,10 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.12.0 (December 8, 2026): a calm wallpaper, and sessions that flow on
+
+- **[Focus wallpaper](Path-as-a-Game#focus-wallpaper):** now a quiet landscape in your theme's colors, a soft dawn or a moonlit night, with no words and no Pomo on it.
+- **Sessions flow on:** when a break ends, focus starts by itself, as breaks already did. The card tells you, with Pause and Skip, and the timer doesn't wait. Copies from before get this switched on once; turn it off in *Settings > Timer*.
+
 ## 1.11.1 (November 28, 2026): the panel, smoother
 
 - **[The panel](The-Panel)** now grows out of the island's pill (or the orb) with a little spring, and tucks back into it when it closes.

@@ -1,4 +1,4 @@
-Games show progress all the time; studying almost never does. So Pomo does: focus earns XP and levels, your [path](Study-Coach#my-path) becomes a skill tree you climb, the big picture shows how your steps connect, and a focus wallpaper keeps today's step in front of you.
+Games show progress all the time; studying almost never does. So Pomo does: focus earns XP and levels, your [path](Study-Coach#my-path) becomes a skill tree you climb, the big picture shows how your steps connect, and a focus wallpaper gives your desktop a calm landscape while you work.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/skill_tree.png" alt="The skill tree at level 23, with Read a CSV unlocking in a burst of petals and Pomo beside today's step; and the big picture, with milestones as islands, arrows between connected steps and what Group and summarise leads to" width="100%"></p>
 
@@ -34,11 +34,11 @@ The map is drawn once and kept. Click **Redraw** after you change your path. Dra
 
 ## Focus wallpaper
 
-Turn it on with *Wallpaper* in *Settings > Focus* (it's off until you do). When a focus session starts, your desktop wallpaper becomes a calm picture with today's step on it, its milestone and goal underneath, and Pomo reading.
+Turn it on with *Wallpaper* in *Settings > Focus* (it's off until you do). When a focus session starts, your desktop wallpaper becomes a calm landscape in your theme's colors: soft hills fading into mist under a low sun, or under the moon and a few stars on dark themes. Nothing is written on it.
 
 - When the session ends, a break starts or Pomo quits, each monitor gets its own wallpaper back.
 - Pomo notes your wallpaper before changing anything, so if Pomo or your PC stops mid-session, your wallpaper comes back the next time Pomo starts.
 - Pick a new wallpaper while you focus, and that one stays.
 - A slideshow or Windows Spotlight is left alone: the focus wallpaper simply doesn't show.
 
-<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/focus_wallpaper.png" alt="The focus wallpaper in light and dark: Pomo reading, Focusing on Clean messy data, and the milestone and goal underneath" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/focus_wallpaper.png" alt="The focus wallpaper in a light and a dark theme: soft hills fading into mist under a low sun, and under the moon and stars" width="100%"></p>

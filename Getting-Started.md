@@ -17,7 +17,7 @@ Pomo opens as a little island at the top of your screen and says hi.
 3. **Name it (optional).** Right-click the timer and choose *Set task*, or let Pomo [name the session after the project in your editor](Focus-Helpers#sessions-named-after-your-project).
 4. **Take your break.** When the session ends, a card offers *Start break* and asks *How was that?* with three faces. One tap helps Pomo [learn what works for you](Focus-Helpers#learns-what-works-for-you).
 
-Change the lengths, your daily goal and auto-start in *Settings > Timer*. See [Using the Timer](Using-the-Timer) for every control.
+Sessions follow each other by themselves: when one ends, the card tells you and the next one starts. Change the lengths, your daily goal and auto-start in *Settings > Timer*. See [Using the Timer](Using-the-Timer) for every control.
 
 ## Updating
 

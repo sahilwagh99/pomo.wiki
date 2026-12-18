@@ -25,7 +25,7 @@ Don't want a buddy? Turn off *Show Pomo* in *Settings > Appearance*.
 
 ## Games
 
-Click the petal next to Pomo (it shows on hover and during breaks), or *Play a game* in the right-click menu, and pick one. Each keeps your best score. Open one during a focus session and Pomo suggests saving it for your break.
+Click the petal next to Pomo (it shows on hover and during breaks), or *Games* on the panel's Pomo tab, and pick one. Each keeps your best score. Open one during a focus session and Pomo suggests saving it for your break.
 
 - **Petal Catch:** a 30-second round. Move Pomo with your mouse or the arrow keys to catch falling sakura petals. Golden petals are worth 3.
 - **Mochi Stack:** a mochi glides back and forth above a tower. Click (or press Space) to drop it. Land it close and the tower grows; a dead-center drop is worth 2. Miss by more than half a mochi and it tumbles off. Each one glides a little faster.
@@ -40,13 +40,13 @@ Playing a game on a break counts toward the *Playtime* [quest](Rewards#daily-que
 
 ## Themes
 
-Pick a theme in *Settings > Appearance* or from the right-click menu: **Matcha** (the default), **Sakura**, **Lavender**, **Peach**, **Mint**, **Lemon** and **Sky** are light; **Cocoa**, **Blueberry**, **Plum**, **Forest** and **Rosewood** are dark.
+Pick a theme in *Settings > Appearance*, or click its swatch on the panel's Pomo tab and the whole app changes. There are twenty: **Matcha** (the default), **Sakura**, **Lavender**, **Peach**, **Mint**, **Lemon**, **Sky**, **Coral**, **Hojicha**, **Earl Grey** and **Cotton Candy** are light; **Cocoa**, **Blueberry**, **Plum**, **Forest**, **Rosewood**, **Midnight**, **Ink**, **Deep Sea** and **Pumpkin** are dark.
 
-<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/themes.png" alt="The orb in all twelve themes" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/themes.png" alt="The orb in all twenty themes" width="100%"></p>
 
 ## Outfits
 
-Pomo has twenty-one outfits. Fourteen are in the wardrobe from the start, four are earned in the [focus garden](Rewards#focus-garden) and three with [daily quests](Rewards#daily-quests-and-badges). Choose one under *Pomo's outfit* in *Settings > Appearance* or in the right-click menu; outfits you haven't earned yet show what they take.
+Pomo has twenty-one outfits. Fourteen are in the wardrobe from the start, four are earned in the [focus garden](Rewards#focus-garden) and three with [daily quests](Rewards#daily-quests-and-badges). Choose one under *Pomo's outfit* in *Settings > Appearance* or with *Outfit* on the panel's Pomo tab; outfits you haven't earned yet show what they take.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/wardrobe.png" alt="All twenty-one outfits" width="100%"></p>
 

@@ -17,7 +17,7 @@ The card at the end of a focus session shows what you earned and how far the nex
 
 ## Skill tree
 
-Open it with *Study > Skill tree* in the right-click menu, the **Skill tree** button in My path or on the dashboard, or from the card when you finish a step.
+Open it with *Skill tree* on the panel's Pomo tab, the **Skill tree** button in My path or on the dashboard, or from the card when you finish a step.
 
 - Your path climbs from the bottom to your goal at the top, milestone by milestone.
 - Done steps glow green with a check, today's step pulses with Pomo standing beside it, and the rest wait with a lock.
@@ -34,11 +34,13 @@ The map is drawn once and kept. Click **Redraw** after you change your path. Dra
 
 ## Focus wallpaper
 
-Turn it on with *Wallpaper* in *Settings > Focus* (it's off until you do). When a focus session starts, your desktop wallpaper becomes a calm landscape in your theme's colors: soft hills fading into mist under a low sun, or under the moon and a few stars on dark themes. Nothing is written on it.
+Turn it on with *Wallpaper* in *Settings > Focus* (it's off until you do). When a focus session starts, your desktop wallpaper becomes a calm landscape in your theme's colors, a soft dawn or a moonlit night on dark themes. Nothing is written on it.
+
+There are seven scenes: misty hills, a mountain lake, a quiet sea, a pine forest, desert dunes, the northern lights and a city at dusk. Pick one, or leave it on **Change by itself**: each session starts with the next scene, and it moves on every 10 minutes of focus (or as often as you set, or once a session).
 
 - When the session ends, a break starts or Pomo quits, each monitor gets its own wallpaper back.
 - Pomo notes your wallpaper before changing anything, so if Pomo or your PC stops mid-session, your wallpaper comes back the next time Pomo starts.
 - Pick a new wallpaper while you focus, and that one stays.
 - A slideshow or Windows Spotlight is left alone: the focus wallpaper simply doesn't show.
 
-<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/focus_wallpaper.png" alt="The focus wallpaper in a light and a dark theme: soft hills fading into mist under a low sun, and under the moon and stars" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/focus_wallpaper.png" alt="The focus wallpaper's seven scenes: misty hills, a mountain lake, a quiet sea by moonlight, a pine forest, desert dunes, the northern lights, a city at dusk and the lake at night" width="100%"></p>

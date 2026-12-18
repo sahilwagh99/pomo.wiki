@@ -47,7 +47,7 @@ Each morning Pomo picks three small quests, from the ones that fit how you use i
 
 Each quest you finish earns its badge, and badges count up when you earn them again. Finishing all three in a day earns **Perfect day**. Quests also unlock outfits: a **star clip** at 5 quests, **bunny ears** at 15 and a **strawberry hat** at 30.
 
-Pomo tells you when you finish one (on your break card if you're mid-session). Today's quests are in the right-click menu, and the dashboard shows them with your badge shelf. Turn quests off in *Settings > Focus*.
+Pomo tells you when you finish one (on your break card if you're mid-session). Today's quests are on the panel's Pomo tab (*Quests*, with how many you've done), and the dashboard shows them with your badge shelf. Turn quests off in *Settings > Focus*.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/quests.png" alt="Today's quests and the badge shelf" width="100%"></p>
 
@@ -93,4 +93,4 @@ New in 1.6. Pomo has a room on the dashboard. It starts with a cushion and a rug
 
 The room keeps time with you. The window goes from sunrise to blue sky to sunset to stars, the room dims a little in the evening while the string lights and lamps glow, and Pomo dozes off after 11 PM. Pomo wears the outfit you picked.
 
-Open the room from the dashboard or with *Pomo's room* in the right-click menu. Updating from an older version? Everything your history has already earned is in the room straight away, and your next session's card lists it.
+Open the room from the dashboard or with *Room* on the panel's Pomo tab. Updating from an older version? Everything your history has already earned is in the room straight away, and your next session's card lists it.

@@ -1,5 +1,18 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.15.0 (December 18, 2026): a mochi for every agent, everything in Pomo's panel, and a timer that never stops
+
+- **[A mochi for every agent](Coding-Agents#a-mochi-for-every-agent):** each coding agent gets its own little mochi next to Pomo, in its own color, on the island, the orb and the panel's Agents tab. It naps while the agent is idle, sweats while it works, puts a hand up when it needs you and waves when it's done. Hover one for its project; click it for your agents.
+- **[The Pomo tab](The-Panel#the-pomo-tab):** the long right-click menu is gone. Right-click the timer and the panel opens on a new Pomo tab with everything as buttons, counts in little bubbles and every theme as a swatch. The Timer tab gains -1 and +10 minutes and buttons for your plan.
+- **[A timer that never stops on its own](Using-the-Timer#controls):** start it once and it runs focus, breaks and round again until you pause it. Skipping or switching mode keeps it running, and [stepping away](Focus-Helpers#away-from-the-pc) no longer pauses it: when you're back, a card offers to take that time off.
+- **[Eight new themes](Meet-Pomo#themes):** Coral, Hojicha, Earl Grey and Cotton Candy (light), Midnight, Ink, Deep Sea and Pumpkin (dark), twenty in all.
+- **[Pomo's own cute voice](Ask-Pomo):** replies read aloud sound small and warm instead of robotic: higher, sing-song and softer, made on your PC. Long replies start right away.
+
+## 1.14.0 (December 9, 2026): seven focus wallpapers, and lighting sync
+
+- **[Focus wallpaper](Path-as-a-Game#focus-wallpaper):** six new scenes beside the misty hills (a mountain lake, a quiet sea, a pine forest, desert dunes, the northern lights and a city at dusk). On *Change by itself* each session starts with the next scene, and it moves on every 10 minutes of focus.
+- **[Lighting sync](Focus-Helpers#lighting-sync):** your RGB keyboard, mouse and other lights glow in Pomo's colors through OpenRGB. Focus is steady and pulses in the last minute, a break breathes, a pause dims and a finished session flashes the next color.
+
 ## 1.13.0 (December 8, 2026): Typing Race, and a Pomo who feels alive
 
 - **[Typing Race](Meet-Pomo#games):** a fourth break game, for typing and English. Type everyday English sentences or useful words while Pomo races a ghost at your best pace. Each race saves your speed and accuracy, shows the words to practice, and compares your last 10 races with the 10 before.

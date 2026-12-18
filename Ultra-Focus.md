@@ -4,7 +4,7 @@ For the days you need to go all in. Pomo powers up, and the apps you pick stay b
 
 ## Going Ultra
 
-1. Click the **lightning button** beside Pomo (on the island, or on the orb's rim), or *Ultra focus* in the right-click menu.
+1. Click the **lightning button** beside Pomo (on the island, or on the orb's rim), or the Ultra focus button along the top of the panel.
 2. **Drag in the apps to block** from your desktop, the Start menu or a folder (or *Browse…*). Shortcuts work, including Steam and Epic game shortcuts. The apps you picked last time are already in the list: untick one to leave it out this time.
 3. Click **Go Ultra!**
 

@@ -1,4 +1,4 @@
-Open the dashboard with the chart button on the timer, *Dashboard* in the right-click menu (or press **D** while the timer has focus), or by double-clicking the tray icon. Pomo puts on glasses while it's open.
+Open the dashboard with the chart button on the timer, the dashboard button along the top of the panel (or press **D** while the timer has focus), or by double-clicking the tray icon. Pomo puts on glasses while it's open.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/dashboard.png" alt="The Pomo dashboard" width="100%"></p>
 

@@ -14,7 +14,7 @@ Pomo only looks at which app is in front, plus the site name in a browser's titl
 
 ## Away from the PC
 
-If the keyboard and mouse have been still for 5 minutes during a focus session, Pomo pauses it and gives that time back. When you return, choose *Resume*, or *It was focus time* if you were reading or thinking. Change the wait, or turn it off.
+The timer never stops on its own, not even when you step away. If the keyboard and mouse have been still for 5 minutes during a focus session, Pomo just notices. When you're back, a card says how long you were gone: *It was focus time* if you were reading or thinking, or *Take it off* to put that time back on the clock so it doesn't count. The timer runs on either way. Change the wait, or turn it off, in *Settings > Focus*.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/presence.png" alt="The Psst... YouTube? card, and the Welcome back card" width="746"></p>
 
@@ -38,11 +38,11 @@ It works with VS Code and editors built on it (Cursor, Windsurf, VSCodium...), J
 
 ## Park a thought
 
-Something pops into your head mid-focus? Press **Ctrl+Alt+Shift+N** from any app, type it, press Enter, and you're back to work. Parked thoughts wait on the break card and in *Parked thoughts* in the right-click menu, where you can tick them off or have Ask Pomo turn them into a plan.
+Something pops into your head mid-focus? Press **Ctrl+Alt+Shift+N** from any app, type it, press Enter, and you're back to work. Parked thoughts wait on the break card and under *Thoughts* on the panel's Pomo tab, where you can tick them off or have Ask Pomo turn them into a plan.
 
 ## Breathe with Pomo
 
-When a break starts, the card offers *Breathe*: about a minute and a half of four rounds of box breathing while Pomo inflates and deflates, 20 seconds to rest your eyes on something far away, and a stretch. It's also in the right-click menu.
+When a break starts, the card offers *Breathe*: about a minute and a half of four rounds of box breathing while Pomo inflates and deflates, 20 seconds to rest your eyes on something far away, and a stretch. It's also *Breathe* on the panel's Pomo tab.
 
 ## Quiet focus
 
@@ -50,7 +50,7 @@ During a focus session, Pomo holds its own alerts that can wait (an agent finish
 
 ## Focus sounds
 
-No music app needed. Pick a sound with the headphones button beside Pomo on the island (or on the orb's rim), in *Focus sounds* in the right-click menu, or in *Settings > General*:
+No music app needed. Pick a sound with the headphones button beside Pomo on the island (or on the orb's rim), on the panel's Music tab, or in *Settings > General*:
 
 - **Rain:** a recording of steady, relaxing rain, in stereo.
 - **Café murmur:** a recording of a café: soft chatter and the clink of cups.
@@ -60,6 +60,16 @@ No music app needed. Pick a sound with the headphones button beside Pomo on the 
 A sound plays on a seamless loop until you pick *Off*. Prefer silence on breaks? Turn on *Only while I focus*. Pomo puts on headphones and listens along. Nothing is downloaded, and the sounds don't touch your system volume.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/sounds.png" alt="Pomo in headphones while rain plays, and the focus sounds menu" width="750"></p>
+
+## Lighting sync
+
+Turn it on in *Settings > Appearance* (it's off until you do). Your RGB keyboard, mouse and anything else with lights glow in Pomo's colors: focus is steady in your focus color and pulses softly in the last minute, a break breathes in its color, a pause dims it, and a finished session flashes the next one's color. Pomo's soft pastels are turned into colors an LED can show.
+
+- Between sessions, when you turn it off and when Pomo quits, each device gets its own effect back.
+- It works through [OpenRGB](https://openrgb.org), which supports most brands. **Install OpenRGB** installs it with winget (Windows asks for permission once), and while the sync is on Pomo starts OpenRGB with its server, waiting in the tray. Turn off *Start OpenRGB and its server for me* to do that yourself.
+- If OpenRGB is already open without its server, Pomo leaves it be and tells you where to turn the server on. The status line shows what it's lighting.
+- Pomo never writes to a device itself. A device with only a "Static" mode gets each color once, without animation, since some save their mode to memory on every change.
+- If a maker's own app keeps taking the lights back, close it while you focus.
 
 ## Listen along
 

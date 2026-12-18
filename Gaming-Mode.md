@@ -16,7 +16,7 @@ When a game is in front, Pomo turns the timer into what matters while you play. 
 - **On:** when a game has been in front for a few seconds. A game is an app in a Steam, Epic, Riot, GOG, Xbox, EA, Ubisoft or Battle.net folder, or anything running fullscreen that works the GPU's 3D engine hard. Browsers, video players, Office, editors and the like never count.
 - **Off:** a little while after you leave the game, so a quick alt-tab to a guide doesn't end it.
 - **Never during a focus session:** a game then is a distraction, and the [distraction check-in and app lock](Focus-Helpers) look after it.
-- **By hand:** *Gaming mode now* on the Gaming tab, or *Gaming mode* in the right-click menu, turns it on (even without a game) or off until you leave that game. *Not a game* remembers an app that isn't one.
+- **By hand:** *Gaming mode now* on the panel's Gaming tab turns it on (even without a game) or off until you leave that game. *Not a game* remembers an app that isn't one.
 - Turn off the automatic switch with *Switch to gaming mode when I play* in *Settings > General*, or the switch on the Gaming tab.
 
 ## What it reads

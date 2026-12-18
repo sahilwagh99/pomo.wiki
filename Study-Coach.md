@@ -6,7 +6,7 @@ For when the hard part isn't the timer, it's knowing what to study, getting star
 
 Not sure which direction to take, or what to study next? A path gives you one goal, broken into steps small enough to start today.
 
-**Make one with Ask Pomo.** Click the **My path** chip in Ask Pomo (or *Study > My path* in the right-click menu, then *Ask Pomo about my path*). Pomo asks a few short questions: what you study, what you want it to lead to, and how much time you have each day. Then it makes your path:
+**Make one with Ask Pomo.** Click the **My path** chip in Ask Pomo (or *My path* on the panel's Pomo tab, then *Ask Pomo about my path*). Pomo asks a few short questions: what you study, what you want it to lead to, and how much time you have each day. Then it makes your path:
 
 - one goal, to try for **8 weeks** (an experiment you can change, not a life decision);
 - 3 to 6 **milestones**;
@@ -18,7 +18,7 @@ No AI key? Use *New path…* in the My path window and add milestones and steps 
 
 - Start a focus session without a task and today's step becomes it.
 - Each finished session on a step counts toward it. Once it has had the pomodoros you planned, the session card asks *Is it done?* with a **Step done** button, and the next step takes over.
-- The dashboard and the right-click menu (*Study*) show today's step, with a button to start it.
+- The dashboard and the panel's Pomo tab (*Study*) show today's step, with a button to start it.
 
 **Make it yours.** In the My path window:
 

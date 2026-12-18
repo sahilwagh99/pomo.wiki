@@ -2,7 +2,7 @@
 
 **The island** (the default) hangs from the top edge of your screen.
 
-- While a session runs, it's a small pill with a mini Pomo and the countdown.
+- While a session runs, it's a small pill with a mini Pomo and the countdown, and a [little mochi for each of your coding agents](Coding-Agents#a-mochi-for-every-agent).
 - Rest the mouse on it (or click it) and [the panel](The-Panel) drops down, with the timer, its controls and much more. With the panel turned off in *Settings > General*, hovering opens the island up the classic way, with the controls, the buttons, a progress bar and what your agents are doing.
 - When nothing is running it stays put. Turn on *Tuck the island away when idle* in *Settings > Appearance* to shrink it to a thin sliver instead; hover the top edge of the screen to bring it back.
 
@@ -12,7 +12,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/orb.png" alt="The orb while focusing, on hover with its buttons, and when a session ends" width="760"></p>
 
-Switch between them with the style button on the timer, *Timer style* in the right-click menu, or *Settings > Appearance*.
+Switch between them with the style button on the timer, *Island* / *Orb* on the panel's Pomo tab, or *Settings > Appearance*.
 
 ## Controls
 
@@ -32,13 +32,17 @@ Switch between them with the style button on the timer, *Timer style* in the rig
 | Ultra focus | The lightning button beside Pomo on the island, or on the orb's rim (gold while it's on). See [Ultra Focus](Ultra-Focus). |
 | Tray icon | Click to bring the timer back; double-click for the dashboard |
 
+**It never stops on its own.** Start it once and it runs the whole loop by itself: focus, break, focus, long break, and round again, for as many loops as you like, until you pause it. Skipping, or switching to another mode while it runs, keeps it running. Locking the PC, stepping away, gaming mode and Ultra focus never pause it.
+
 **Pomodoro turns.** Dots show your place in the cycle before the long break, and *3/8 today* tracks your daily goal.
 
-**When a session ends** you get a Windows notification, a sound (four built in), a soft glow on the timer and a pop-up card with *Start break* / *Skip*. Turn each one on or off in *Settings > Alerts*.
+**When a session ends** you get a Windows notification, a sound (four built in), a soft glow on the timer and a pop-up card. The next session has already started by then; the card tells you what's next, with *Pause* and *Skip*. Turn each one on or off in *Settings > Alerts*.
 
-## The right-click menu
+## Right-click: everything else
 
-Right-click the timer (or the tray icon) for everything else: switch mode, add time, set task (and its note), your plan, park a thought, parked thoughts, notes (open notes, today's note, notes for your task and today's step), sticky notes (new, show all, hide all, reminders coming up), open the panel, gaming mode, daily goal, timer style, theme, Pomo's outfit, Pomo's room, Study (today's step, just 10 minutes, my path, study log, Teach Pomo, review cards, ride the urge), Ultra focus, Ask Pomo, Talk to Pomo, games, Breathe with Pomo, focus sounds, today's quests, music, reviews waiting, coding agents, the dashboard, settings, run on startup, hide and quit.
+Right-click the timer and [the panel](The-Panel) opens on its [Pomo tab](The-Panel#the-pomo-tab): talking to Pomo, study, games, breathing, Pomo's room, quests, every theme as a swatch, outfits, the timer style, your daily goal, updates, run on startup, hide and quit, all as buttons. Right-click again to tuck it away. Switching mode, adding time, your task and your plan are on the panel's Timer tab.
+
+The tray icon's menu keeps the basics: start or pause, skip, Pomo's menu (the Pomo tab), the dashboard, settings, show or hide the timer, and quit.
 
 ## On the taskbar
 

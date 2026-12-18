@@ -8,6 +8,15 @@ Pomo is a cozy Pomodoro timer for Windows, starring Pomo the matcha mochi. It si
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/hero.png" alt="Pomo's island at the top of the screen, with the first-launch card" width="503"></p>
 
+## New in 1.15: a mochi for every agent
+
+- **[A mochi for every agent](Coding-Agents#a-mochi-for-every-agent):** each coding agent gets its own little mochi next to Pomo, in its own color. It naps while the agent is idle, sweats while it works, puts a hand up when it needs you and waves when it's done.
+- **[Everything in Pomo's panel](The-Panel#the-pomo-tab):** right-click the timer and the panel opens on its new Pomo tab, with everything from the old right-click menu as buttons.
+- **[A timer that never stops on its own](Using-the-Timer#controls):** start it once and it runs focus, breaks and round again until you pause it.
+- **[Eight new themes](Meet-Pomo#themes)** (twenty in all) and **Pomo's own cute voice** for replies read aloud.
+
+Also new in 1.14: [seven focus wallpapers](Path-as-a-Game#focus-wallpaper) that take turns, and [lighting sync](Focus-Helpers#lighting-sync) for RGB keyboards and mice.
+
 ## New in 1.11: the panel and gaming mode
 
 - **[The panel](The-Panel):** rest on the island (or click the orb) and a wide panel drops down with tabs for the timer, notes, music, your coding agents, habits, a calendar with the weather, system controls (volume, speakers, brightness, Bluetooth), clipboard history, a shelf for files, an app launcher and recent documents.
@@ -35,12 +44,12 @@ Also new in 1.8: [Learn it for real and Train your focus](Learn-and-Train); and 
 | Page | What's there |
 |---|---|
 | [Getting Started](Getting-Started) | Install, the first launch, updating, uninstalling, coming from FocusOrb |
-| [Using the Timer](Using-the-Timer) | The island and the orb, controls, the taskbar button, shortcuts, the right-click menu |
+| [Using the Timer](Using-the-Timer) | The island and the orb, controls, a timer that never stops on its own, the taskbar button, shortcuts, right-click and the tray menu |
 | [Meet Pomo](Meet-Pomo) | Pomo's moods, petting and treats, the games (Typing Race too), themes and outfits |
 | [Study Coach](Study-Coach) | My path, starting small, the study log in English, and App lock |
 | [Learn and Train](Learn-and-Train) | Curious first, Teach Pomo, review cards, the focus ladder, Ride the urge, Study with Pomo |
 | [Your Path as a Game](Path-as-a-Game) | XP and levels, the skill tree, the big picture and the focus wallpaper |
-| [The Panel](The-Panel) | The drop-down panel and its thirteen tabs: timer, notes, music, agents, habits, calendar and weather, gaming, system, clipboard, shelf, launcher, docs |
+| [The Panel](The-Panel) | The drop-down panel and its fourteen tabs: home, Pomo, timer, notes, music, agents, habits, calendar and weather, gaming, system, clipboard, shelf, launcher, docs |
 | [Gaming Mode](Gaming-Mode) | The timer as a telemetry readout while you play: FPS, GPU, CPU, temperatures |
 | [Notes and Sticky Notes](Notes-and-Sticky-Notes) | Linked Markdown notes with a graph, study and daily notes, and sticky notes with checklists and reminders |
 | [Habits and Ranks](Habits-and-Ranks) | Your habits month by month, the daily match, the medal ladder, and your rank on the timer |

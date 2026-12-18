@@ -16,7 +16,7 @@ Trying to answer before you learn helps you learn (researchers call it the prete
 
 ### Teach Pomo
 
-When a step is done, the session card offers **Teach Pomo**. You can also open it any time with *Study > Teach Pomo* in the right-click menu.
+When a step is done, the session card offers **Teach Pomo**. You can also open it any time with *Teach Pomo* on the panel's Pomo tab.
 
 1. Explain the step in a few sentences, as if to a friend who's new to it, and click **Teach**.
 2. Pomo plays a curious beginner: he tells you one thing your explanation made clear, then asks one follow-up that makes you think a step deeper. He also brings back the curious question and your guess, so you can answer it now.
@@ -30,7 +30,7 @@ No AI key? Your explanation still goes in your study log, and you can add review
 
 Each card comes back after **1, 3, 7, 14 and 30 days**, a little later each time you remember it. A miss starts it over, and it comes back tomorrow.
 
-- **Where:** the morning card shows how many are due, with a **Review** button; the dashboard's study card has a **Review cards** button; and *Study > Review cards* in the right-click menu.
+- **Where:** the morning card shows how many are due, with a **Review** button; the dashboard's study card has a **Review cards** button; and *Review* on the panel's Pomo tab.
 - **How:** read the question and think of the answer, then **Show the answer** and pick **Got it** or **Not yet**.
 - **Your own cards:** add a question and answer at the bottom of the review window, with or without an AI key. They come up tomorrow.
 
@@ -57,7 +57,7 @@ The card at the end of a session tells you when you level up (*Focus ladder: lev
 
 ### Ride the urge
 
-Want to play a game instead? Click **Ride the urge** on the [app lock](Study-Coach#app-lock) card, use *Study > Ride the urge* in the right-click menu, or pick **Ride the urge first** before powering down [Ultra focus](Ultra-Focus).
+Want to play a game instead? Click **Ride the urge** on the [app lock](Study-Coach#app-lock) card, use *Urge* on the panel's Pomo tab, or pick **Ride the urge first** before powering down [Ultra focus](Ultra-Focus).
 
 For **90 seconds**, Pomo breathes with you, in for 4 and out for 6, while a wave shows the urge rising, peaking and passing. Urges fade if you don't act on them, and every one you ride out makes the next one easier.
 

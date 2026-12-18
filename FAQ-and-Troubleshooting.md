@@ -48,7 +48,7 @@
 
 **My focus length keeps changing.** That's the [focus ladder](Learn-and-Train#focus-ladder): it sets your focus length and moves it 5 minutes at a time. Turn it off in *Settings > Focus* to pick your own length again.
 
-**Where are my review cards?** In *Study > Review cards* in the right-click menu. Cards only show on the days they're due; the morning card and the dashboard tell you how many.
+**Where are my review cards?** On the panel's Pomo tab: *Review*, in the Study card, with a bubble showing how many are due. Cards only show on the days they're due; the morning card and the dashboard tell you how many.
 
 ## The panel and gaming mode
 
@@ -66,7 +66,7 @@
 
 **Can I use my Obsidian vault?** Yes: click **Change…** in the notes window and pick the vault's folder. Pomo skips Obsidian's `.obsidian` folder and writes links the way Obsidian reads them.
 
-**My sticky notes didn't come back after a restart.** They come back when Pomo starts, so turn on *Run on startup* in the right-click menu. Hidden notes (×) stay hidden until *Show all*.
+**My sticky notes didn't come back after a restart.** They come back when Pomo starts, so turn on *On startup* on the panel's Pomo tab. Hidden notes (×) stay hidden until *Show all*.
 
 **A reminder didn't go off.** Pomo has to be running at that time. If it wasn't, the reminder goes off as missed the next time Pomo starts.
 

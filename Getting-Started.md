@@ -14,10 +14,10 @@ Pomo opens as a little island at the top of your screen and says hi.
 
 1. **Pick a style.** Keep the island, or click **Switch to orb** on the welcome card for a round timer you can drag anywhere. The style button on the timer switches back and forth any time.
 2. **Start.** Hover the timer and click the round play button (or press **Space** while the timer has focus). The default is 25 minutes of focus, then a 5-minute break, with a 15-minute long break after every four.
-3. **Name it (optional).** Right-click the timer and choose *Set task*, or let Pomo [name the session after the project in your editor](Focus-Helpers#sessions-named-after-your-project).
+3. **Name it (optional).** Click *Set task* on the panel's Timer tab, or let Pomo [name the session after the project in your editor](Focus-Helpers#sessions-named-after-your-project).
 4. **Take your break.** When the session ends, a card offers *Start break* and asks *How was that?* with three faces. One tap helps Pomo [learn what works for you](Focus-Helpers#learns-what-works-for-you).
 
-Sessions follow each other by themselves: when one ends, the card tells you and the next one starts. Change the lengths, your daily goal and auto-start in *Settings > Timer*. See [Using the Timer](Using-the-Timer) for every control.
+Sessions follow each other by themselves: when one ends, the card tells you and the next one starts. The timer never stops on its own: it runs through breaks and round again until you pause it. Change the lengths and your daily goal in *Settings > Timer*. See [Using the Timer](Using-the-Timer) for every control.
 
 ## Updating
 
@@ -34,7 +34,7 @@ When the card shows up:
 - **If you don't answer it,** it comes back a couple of hours later.
 - **With the timer hidden (or pop-up cards off),** you get a Windows notification instead. Click it and the card appears.
 
-You can also update from *Update to Pomo X* in the right-click menu, or with **Check now** and **Update now** in *Settings > General*, where you can also turn updates off.
+You can also update with the *Update* button on the panel's Pomo tab (it lights up when one is ready), or with **Check now** and **Update now** in *Settings > General*, where you can also turn updates off.
 
 On 1.4 or earlier, download and run the newest installer once; from then on, updates come to you.
 

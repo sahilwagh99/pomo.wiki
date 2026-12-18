@@ -4,7 +4,7 @@ Write down what you learn, linked like a little wiki, and keep little notes on y
 
 ## Notes
 
-Open your notes with the notebook button along the top of the timer, or from the right-click menu (*Notes > Open notes…*).
+Open your notes with the notebook button along the top of the timer, or with *Open notes* on the panel's Notes tab.
 
 ### Plain Markdown files
 
@@ -53,7 +53,7 @@ Little notes for your screen, as many as you like.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/stickies.png" alt="Sticky notes in a light and a dark theme, with checklists, one with a reminder at 6:00 PM and one ringing now" width="620"></p>
 
-- **Make one:** the sticky-note button on the timer (beside Pomo on the island, on the orb's rim) makes one by your mouse. Once you have some, it also shows or hides them all, as does *Sticky notes* in the right-click menu. The **+** on a note makes another beside it (Ctrl+N).
+- **Make one:** the sticky-note button on the timer (beside Pomo on the island, on the orb's rim) makes one by your mouse. Once you have some, it also shows or hides them all, and the panel's Notes tab lists them. The **+** on a note makes another beside it (Ctrl+N).
 - **Anywhere:** drag one by its top strip, resize it from the corner, and pin it above other windows with the pin.
 - **In your theme:** each takes your theme's focus, break or long-break color, or plain paper, and changes with your theme.
 - **Bullets, checklists, strikethrough and bold:** type `- ` for bullets or `[] ` for a checklist, or use the buttons along the bottom: bullets (Ctrl+Shift+L), checklist (Ctrl+Shift+C), strikethrough (Ctrl+T) and bold (Ctrl+B). Click a box, or press Ctrl+Enter, to tick it: done items fade and get crossed out.
@@ -67,4 +67,4 @@ When it's time, the note jumps to the front and bounces, Pomo hops and says what
 
 ### After a restart
 
-Each note is saved as you type, when you click away, and again as Windows shuts down. They all come back where you left them whenever Pomo starts. With your first sticky note, Pomo offers to start with Windows, so they're on screen after every restart; you can also turn on *Run on startup* in the right-click menu.
+Each note is saved as you type, when you click away, and again as Windows shuts down. They all come back where you left them whenever Pomo starts. With your first sticky note, Pomo offers to start with Windows, so they're on screen after every restart; you can also turn on *On startup* on the panel's Pomo tab.

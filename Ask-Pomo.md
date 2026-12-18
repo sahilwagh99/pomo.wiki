@@ -14,7 +14,7 @@ The chips under the chat give you a head start:
 
 ## Ask Pomo can do it for you
 
-Say what you want and Pomo sets it up: *"45 minutes on the thesis, then 10 off, three rounds"*. It can start a focus session or a break, set your current task, line up a plan of tasks (each with a number of pomodoros), and change your session lengths. A line in the chat shows what it did. Your plan is in the right-click menu, and when a focus session ends the card tells you what's next.
+Say what you want and Pomo sets it up: *"45 minutes on the thesis, then 10 off, three rounds"*. It can start a focus session or a break, set your current task, line up a plan of tasks (each with a number of pomodoros), and change your session lengths. A line in the chat shows what it did. Your plan is on the panel's Timer tab, and when a focus session ends the card tells you what's next.
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/ask_tools.png" alt="Ask Pomo setting up three 45-minute rounds and starting the first one" width="350"></p>
 
@@ -42,7 +42,7 @@ Ask out loud instead of typing:
 
 - **From any app:** hold **Ctrl+Alt+Shift+Space**, say your question, and let go. Ask Pomo opens with your question and answers it.
 - **In Ask Pomo:** hold the mic button while you speak, or click it once and talk; Pomo stops when you pause.
-- **Replies read aloud:** click the speaker in Ask Pomo's header (or turn on *Read Pomo's replies aloud* in *Settings > AI*) and Pomo reads its answers in a soft Windows voice, its mouth moving along.
+- **Replies read aloud:** click the speaker in Ask Pomo's header (or turn on *Read Pomo's replies aloud* in *Settings > AI*) and Pomo reads its answers in its own cute voice, its mouth moving along. It's a Windows voice made higher, sing-song and softer, all on your PC; untick *Pomo's own cute voice* in *Settings > AI* for the plain one.
 
 | Who hears you (*Settings > AI*) | How | Your voice goes to |
 |---|---|---|

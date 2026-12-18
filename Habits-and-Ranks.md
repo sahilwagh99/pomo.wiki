@@ -4,7 +4,7 @@ Keep the habits you care about (the gym, reading, calling home, no fast food) an
 
 ## Set up your habits
 
-Open the tracker by clicking the medal on your timer, or with *Habit tracker…* in the right-click menu (once you track habits, it's in the *Habits* menu). Click **Add habits**:
+Open the tracker by clicking the medal on your timer, or with *Habit tracker* on the panel's Habits tab. Click **Add habits**:
 
 1. Name each habit, for example *Read 10 pages*.
 2. Give it a monthly goal: on how many days of the month you want to do it. 31 means every day, in any month; *Laundry* might be 5.
@@ -17,7 +17,7 @@ Remove a habit with its **✕** in **Edit habits**. It stops counting from today
 ## Tick them off
 
 - **In the tracker:** click a box in today's column. Click again to untick it.
-- **From the right-click menu:** *Habits* lists today's habits; click one to tick it.
+- **From the panel:** the Habits tab lists today's habits; tick one there.
 - **Forgot one?** Yesterday stays open: tick it today. Older days are final.
 
 When you reach today's target, Pomo celebrates and tells you.

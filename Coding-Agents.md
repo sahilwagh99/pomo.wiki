@@ -23,9 +23,24 @@ Open *Settings > Agents* and click the button for each agent you use. Pomo adds 
 | Changes to review | Yes | Yes | Yes |
 | Finish and waiting notices | Yes | Yes | Yes |
 
-- **Live status.** Pomo's thought bubble while an agent works, and each session's project and activity on the island and in the right-click menu (for example *pomo: Editing app.py*). A "!" appears when one needs you.
+- **Live status.** Pomo's thought bubble while an agent works, and each session's project and activity on the island and on the panel's Agents tab (for example *pomo: Editing app.py*). A "!" appears when one needs you, and each agent has [its own little mochi](#a-mochi-for-every-agent).
 - **Approvals.** When the agent would ask for permission, a card shows the project and the exact command or file, with **Allow**, **Deny**, **Deny with a note** and **In terminal**. If you don't answer within the wait time (60 seconds by default), the agent asks in the terminal as usual. Nothing is ever approved without your click.
 - **Heads-up when it's done.** A notification when an agent finishes a long task (over 30 seconds by default) or waits for your input. Cards name the agent (*web: Codex finished*).
+
+## A mochi for every agent
+
+Each coding agent gets its own little mochi on the timer, right next to Pomo, in its own color (Strawberry, Blueberry, Custard, Taro and more). You can tell what every agent is doing at a glance:
+
+- **Naps** while the agent is idle, or has gone quiet for 10 minutes: eyes closed, a slow breath and a drifting "z".
+- **Sweats** while it works: a busy little bounce and a drop of sweat.
+- **Puts a hand up** when it needs you, for a permission or a question, with a "!" over its head.
+- **Waves** when it's done, then sits there happily until it dozes off.
+
+<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/agent_mochis.png" alt="The island with four agents' mochis beside Pomo, compact and open, and the five moods: naps when idle, sweats while working, hand up when it needs you, waves when done, happy a while after" width="760"></p>
+
+On the island the mochis sit between Pomo and the time, and the pill grows a little for each. With more than four agents, the ones that need you or are busy get the seats and the rest show as *+2*. On the orb they sit on the rim, beside Pomo. Each agent keeps its mochi while it runs, and the same mochi shows on the panel's Agents tab.
+
+Hover a mochi to see which project it is and what it's doing; rest on it and the panel opens on your agents. Click it and it jumps, and your agents open in the panel. Turn the mochis off in *Settings > Agents* to get the small status dot back.
 
 ## Answer Claude from Pomo
 
@@ -42,7 +57,7 @@ At your terminal nothing waits: the agent asks and stops there as usual, and Pom
 
 When an agent finishes a turn that changed files, the finish notice offers them as focus work: *api: Claude finished. It changed 4 files (+138 / -26 lines). Review them in your next focus session?* **Review next** makes *Review Claude's changes in api* your next focus task.
 
-Reviews you leave for later wait in *Reviews waiting* in the right-click menu, on the dashboard, and on the "Where was I?" card. More changes in the same project add up to one review. Finish a focus session on a review and it leaves the list (and counts toward the *Code reviewer* quest). Line counts are estimated from the edits the agent made.
+Reviews you leave for later wait in *Reviews waiting* on the panel's Agents tab, on the dashboard, and on the "Where was I?" card. More changes in the same project add up to one review. Finish a focus session on a review and it leaves the list (and counts toward the *Code reviewer* quest). Line counts are estimated from the edits the agent made.
 
 ## Agent-paced pomodoros
 

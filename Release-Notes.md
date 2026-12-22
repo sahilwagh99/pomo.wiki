@@ -1,6 +1,8 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
-## 1.16.0 (December 22, 2026): diagrams, mind maps, mochis from the start and six new wallpapers
+## 1.16.1 (December 22, 2026): diagrams, mind maps, mochis from the start and six new wallpapers
+
+(The first 1.16 release: 1.16.0 was tagged, but its build stopped on a flaky test before it was published.)
 
 - **[Mermaid diagrams](Diagrams-and-Mind-Maps#mermaid-diagrams):** type Mermaid code on the left and the diagram draws itself on the right as you type, in your theme's colors and offline. Flowcharts, sequence diagrams, state diagrams, pie charts and mind maps, saved as notes in a *Diagrams* folder.
 - **[Mind maps](Diagrams-and-Mind-Maps#mind-maps):** your main idea in the middle and branches in pastel colors. Tab adds an idea, Enter adds one beside it, drag ideas to move them, fold branches away, undo anything. Saved as an outline note, exported as a picture or copied as Mermaid.

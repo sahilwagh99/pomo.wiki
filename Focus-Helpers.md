@@ -61,16 +61,6 @@ A sound plays on a seamless loop until you pick *Off*. Prefer silence on breaks?
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/sounds.png" alt="Pomo in headphones while rain plays, and the focus sounds menu" width="750"></p>
 
-## Lighting sync
-
-Turn it on in *Settings > Appearance* (it's off until you do). Your RGB keyboard, mouse and anything else with lights glow in Pomo's colors: focus is steady in your focus color and pulses softly in the last minute, a break breathes in its color, a pause dims it, and a finished session flashes the next one's color. Pomo's soft pastels are turned into colors an LED can show.
-
-- Between sessions, when you turn it off and when Pomo quits, each device gets its own effect back.
-- It works through [OpenRGB](https://openrgb.org), which supports most brands. **Install OpenRGB** installs it with winget (Windows asks for permission once), and while the sync is on Pomo starts OpenRGB with its server, waiting in the tray. Turn off *Start OpenRGB and its server for me* to do that yourself.
-- If OpenRGB is already open without its server, Pomo leaves it be and tells you where to turn the server on. The status line shows what it's lighting.
-- Pomo never writes to a device itself. A device with only a "Static" mode gets each color once, without animation, since some save their mode to memory on every change.
-- If a maker's own app keeps taking the lights back, close it while you focus.
-
 ## Listen along
 
 Playing music on Spotify, YouTube in a browser, or any app in Windows' media controls? Pomo shows what's playing and lets you control it.

@@ -61,9 +61,9 @@ The workflow in `.github/workflows/release.yml` builds on every push. A version 
 | Rewards | `garden.py` (the tree and outfit unlocks), `quests.py` (quests and badges), `room.py` (Pomo's room) |
 | Study | `studypath.py` (your path), `learnloop.py` (the learning loop and focus ladder), `skills.py` (XP, levels and the big picture) and their windows; `wallpaper.py` swaps the desktop wallpaper through Windows' `IDesktopWallpaper` on a worker thread |
 | Notes | `notes.py` (the vault on disk: links, tags, backlinks, search, renaming, the daily note) and `notes_window.py` (the Markdown editor, the side panels and the graph) |
+| Diagrams and mind maps | `mermaid.py` reads Mermaid code, lays it out and draws it with QPainter (no browser, works offline), and `diagram_window.py` is the builder; `mindmap.py` is the map's tree, its Markdown and Mermaid in and out, layout and drawing, and `mindmap_window.py` the builder |
 | Panel | `panel.py` (the window, tabs and card building blocks), `panel_home.py` (Home and the list of tabs), `panel_pomo.py` (the Pomo tab), `panel_pages.py`, `panel_calendar.py`, `panel_desk.py`, `panel_system.py`, `panel_gaming.py`; `system.py` (Core Audio, IPolicyConfig, WMI and WinRT through ctypes), `weather.py` (Open-Meteo) |
 | Gaming mode | `gaming.py` (when it's on, and drawing the readout), `gamedetect.py` (what's in front, and whether it's a game), `telemetry.py` (a worker thread reading PDH counters, D3DKMT, RivaTuner's and HWiNFO's shared memory, and PresentMon). `build.bat` fetches PresentMon with `tools/fetch_presentmon.py`, checking its hash |
-| Lighting sync | `rgb.py` talks to OpenRGB's SDK server over a local socket: Pomo's colors on RGB devices, and each device's own effect back after |
 | Sticky notes | `stickies.py`: each note is a small frameless window; text is kept as Markdown in `stickies.json`, with places, colors and reminders |
 | Habits | `habits.py` (habits, the daily match, the rank ladder, the month view, Excel import with the standard library), `medals.py` (the medals, the arc and the bar), `habit_window.py`; ticks and settled days in `history.db` |
 

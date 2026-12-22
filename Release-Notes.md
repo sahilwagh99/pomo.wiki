@@ -1,5 +1,13 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.16.0 (December 22, 2026): diagrams, mind maps, mochis from the start and six new wallpapers
+
+- **[Mermaid diagrams](Diagrams-and-Mind-Maps#mermaid-diagrams):** type Mermaid code on the left and the diagram draws itself on the right as you type, in your theme's colors and offline. Flowcharts, sequence diagrams, state diagrams, pie charts and mind maps, saved as notes in a *Diagrams* folder.
+- **[Mind maps](Diagrams-and-Mind-Maps#mind-maps):** your main idea in the middle and branches in pastel colors. Tab adds an idea, Enter adds one beside it, drag ideas to move them, fold branches away, undo anything. Saved as an outline note, exported as a picture or copied as Mermaid.
+- **[Every agent's mochi, from the start](Coding-Agents#a-mochi-for-every-agent):** Claude Code (Peach), Codex CLI (Snow) and Gemini CLI (Blueberry) each have their mochi on the timer even before you connect them: napping with nothing running, and faded until connected. Click a faded one to connect it.
+- **[Six new focus wallpapers](Path-as-a-Game#focus-wallpaper):** a cherry blossom river, tea terraces, a bamboo grove, a snowy village, lavender fields and sky lanterns, thirteen in all.
+- **Lighting sync is gone:** the RGB keyboard and mouse sync from 1.14 has been removed, with its settings.
+
 ## 1.15.0 (December 18, 2026): a mochi for every agent, everything in Pomo's panel, and a timer that never stops
 
 - **[A mochi for every agent](Coding-Agents#a-mochi-for-every-agent):** each coding agent gets its own little mochi next to Pomo, in its own color, on the island, the orb and the panel's Agents tab. It naps while the agent is idle, sweats while it works, puts a hand up when it needs you and waves when it's done. Hover one for its project; click it for your agents.
@@ -11,7 +19,7 @@ Download any version from the [Releases page](https://github.com/sahilwagh99/pom
 ## 1.14.0 (December 9, 2026): seven focus wallpapers, and lighting sync
 
 - **[Focus wallpaper](Path-as-a-Game#focus-wallpaper):** six new scenes beside the misty hills (a mountain lake, a quiet sea, a pine forest, desert dunes, the northern lights and a city at dusk). On *Change by itself* each session starts with the next scene, and it moves on every 10 minutes of focus.
-- **[Lighting sync](Focus-Helpers#lighting-sync):** your RGB keyboard, mouse and other lights glow in Pomo's colors through OpenRGB. Focus is steady and pulses in the last minute, a break breathes, a pause dims and a finished session flashes the next color.
+- **Lighting sync** (removed in 1.16): your RGB keyboard, mouse and other lights glow in Pomo's colors through OpenRGB. Focus is steady and pulses in the last minute, a break breathes, a pause dims and a finished session flashes the next color.
 
 ## 1.13.0 (December 8, 2026): Typing Race, and a Pomo who feels alive
 

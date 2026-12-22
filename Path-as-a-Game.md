@@ -36,11 +36,11 @@ The map is drawn once and kept. Click **Redraw** after you change your path. Dra
 
 Turn it on with *Wallpaper* in *Settings > Focus* (it's off until you do). When a focus session starts, your desktop wallpaper becomes a calm landscape in your theme's colors, a soft dawn or a moonlit night on dark themes. Nothing is written on it.
 
-There are seven scenes: misty hills, a mountain lake, a quiet sea, a pine forest, desert dunes, the northern lights and a city at dusk. Pick one, or leave it on **Change by itself**: each session starts with the next scene, and it moves on every 10 minutes of focus (or as often as you set, or once a session).
+There are thirteen scenes: misty hills, a mountain lake, a quiet sea, a pine forest, desert dunes, the northern lights, a city at dusk, a cherry blossom river, tea terraces, a bamboo grove, a snowy village, lavender fields and sky lanterns. Pick one, or leave it on **Change by itself**: each session starts with the next scene, and it moves on every 10 minutes of focus (or as often as you set, or once a session).
 
 - When the session ends, a break starts or Pomo quits, each monitor gets its own wallpaper back.
 - Pomo notes your wallpaper before changing anything, so if Pomo or your PC stops mid-session, your wallpaper comes back the next time Pomo starts.
 - Pick a new wallpaper while you focus, and that one stays.
 - A slideshow or Windows Spotlight is left alone: the focus wallpaper simply doesn't show.
 
-<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/focus_wallpaper.png" alt="The focus wallpaper's seven scenes: misty hills, a mountain lake, a quiet sea by moonlight, a pine forest, desert dunes, the northern lights, a city at dusk and the lake at night" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/focus_wallpaper.png" alt="The focus wallpaper's thirteen scenes in light and dark themes: misty hills, a mountain lake, a quiet sea by moonlight, a pine forest, desert dunes, the northern lights, a city at dusk, a cherry blossom river, tea terraces, a bamboo grove, a snowy village, lavender fields, sky lanterns at night, and a few of them again after dark" width="100%"></p>

@@ -8,6 +8,13 @@ Pomo is a cozy Pomodoro timer for Windows, starring Pomo the matcha mochi. It si
 
 <p align="center"><img src="https://raw.githubusercontent.com/sahilwagh99/pomo/main/docs/hero.png" alt="Pomo's island at the top of the screen, with the first-launch card" width="503"></p>
 
+## New in 1.16: diagrams and mind maps
+
+- **[Mermaid diagrams](Diagrams-and-Mind-Maps#mermaid-diagrams):** type Mermaid code and the diagram draws itself right beside it, as you type.
+- **[Mind maps](Diagrams-and-Mind-Maps#mind-maps):** map out an idea branch by branch, with the keyboard or by dragging.
+- **[Every agent's mochi, from the start](Coding-Agents#a-mochi-for-every-agent):** napping until a session starts, and faded until you connect that agent.
+- **[Thirteen focus wallpapers](Path-as-a-Game#focus-wallpaper):** six new scenes, from cherry blossoms to sky lanterns.
+
 ## New in 1.15: a mochi for every agent
 
 - **[A mochi for every agent](Coding-Agents#a-mochi-for-every-agent):** each coding agent gets its own little mochi next to Pomo, in its own color. It naps while the agent is idle, sweats while it works, puts a hand up when it needs you and waves when it's done.
@@ -15,7 +22,7 @@ Pomo is a cozy Pomodoro timer for Windows, starring Pomo the matcha mochi. It si
 - **[A timer that never stops on its own](Using-the-Timer#controls):** start it once and it runs focus, breaks and round again until you pause it.
 - **[Eight new themes](Meet-Pomo#themes)** (twenty in all) and **Pomo's own cute voice** for replies read aloud.
 
-Also new in 1.14: [seven focus wallpapers](Path-as-a-Game#focus-wallpaper) that take turns, and [lighting sync](Focus-Helpers#lighting-sync) for RGB keyboards and mice.
+Also new in 1.14: [focus wallpapers](Path-as-a-Game#focus-wallpaper) that take turns.
 
 ## New in 1.11: the panel and gaming mode
 

@@ -13,6 +13,7 @@
 - [The Panel](The-Panel)
 - [Gaming Mode](Gaming-Mode)
 - [Notes and Sticky Notes](Notes-and-Sticky-Notes)
+- [Diagrams and Mind Maps](Diagrams-and-Mind-Maps)
 - [Ultra Focus](Ultra-Focus)
 - [Focus Helpers](Focus-Helpers)
 - [Rewards](Rewards)

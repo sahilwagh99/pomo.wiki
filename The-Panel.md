@@ -22,7 +22,7 @@ The tabs, the date and time, and quick buttons: Ultra focus, a new sticky note, 
 | Home | The timer with Pomo, the clock and today's weather, quick controls (volume, brightness, speakers, lock, Ultra focus, mic, screenshot, a sticky note, focus sounds) and a quick note |
 | Pomo | Everything that used to be in the right-click menu, as buttons (see [below](#the-pomo-tab)) |
 | Timer | The timer, focus, short break or long break (switching keeps a running timer running), +1, +5, +10 and -1 minute, set task, *just 10 minutes*, your plan (skip to the next task, clear it, your task's note) and today's pomodoros |
-| Notes | A quick note (Ctrl+Enter adds it to today's daily note, or make it a sticky note), recent notes and your sticky notes |
+| Notes | A quick note (Ctrl+Enter adds it to today's daily note, or make it a sticky note), recent notes, your sticky notes, and Draw: the [diagram and mind map builders](Diagrams-and-Mind-Maps) |
 | Music | What's playing, with its cover and controls, and the [focus sounds](Focus-Helpers) |
 | Agents | Your [coding agents](Coding-Agents), working, waiting or done, and the changes waiting for your review |
 | Habits | Your [rank](Habits-and-Ranks), today's step and today's habits to tick |

@@ -29,7 +29,9 @@ Open *Settings > Agents* and click the button for each agent you use. Pomo adds 
 
 ## A mochi for every agent
 
-Each coding agent gets its own little mochi on the timer, right next to Pomo, in its own color (Strawberry, Blueberry, Custard, Taro and more). You can tell what every agent is doing at a glance:
+Each coding agent gets its own little mochi on the timer, right next to Pomo, in its own color: Claude Code is Peach, Codex CLI is Snow and Gemini CLI is Blueberry, and when more sessions run at once they get Strawberry, Custard, Taro and more.
+
+The mochis are there from the start, even before you connect anything. An agent with no session running naps on the timer, and one you haven't connected yet is faded: click it and *Settings > Agents* opens, where you connect it. You can tell what every agent is doing at a glance:
 
 - **Naps** while the agent is idle, or has gone quiet for 10 minutes: eyes closed, a slow breath and a drifting "z".
 - **Sweats** while it works: a busy little bounce and a drop of sweat.

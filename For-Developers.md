@@ -51,6 +51,7 @@ The workflow in `.github/workflows/release.yml` builds on every push. A version 
 | Timer | `engine.py`: a state machine on a monotonic clock, logging each session to SQLite (`storage.py`) |
 | Views | `island.py` and `orb.py` draw the timer; `pomo.py` draws and animates Pomo; `agent_mochi.py` draws each coding agent's mochi; `toast.py` shows the cards |
 | Controller | `app.py` wires it all together: tray, menus, notifications, quests, updates |
+| Memory | `ui_gc.py` switches off Python's automatic cycle collector and collects on a one-second timer on the UI thread instead. Collected on a worker thread, a Qt object with a running timer was freed there, and Qt can't stop a timer from another thread, so its next tick crashed Pomo. `main.py` and the tests install it |
 | Coding agents | The agents run `Pomo.exe --pomo-hook` from their hooks (`hook.py`), which hands each event to the running Pomo over a local named pipe (`agents.py`). `claude_hooks.py` and `agent_hooks.py` add and remove the hooks. |
 | Sound | PySide6 Essentials has no QtMultimedia, so `audio.py` plays and records through Windows' waveOut and waveIn with ctypes, and decodes MP3 with Media Foundation |
 | Voice | `voice.py` uses Windows' speech engines through Windows PowerShell (Pomo's cute voice is SSML prosody plus a resample and a soft low-pass in Python), or OpenAI and Gemini transcription |

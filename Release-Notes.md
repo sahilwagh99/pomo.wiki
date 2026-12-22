@@ -1,8 +1,13 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.16.2 (December 22, 2026): no more random crashes
+
+- **A rare random crash is fixed.** Python tidies up unused objects on whichever thread happens to be busy at the time. When that was one of Pomo's background threads (a chat reply streaming in, the music or system readings) and what it tidied up was a closed window that still had a timer, the timer's next tick could crash Pomo. Pomo now does that tidying on its main thread only, once a second.
+- Ultra focus's embers no longer ask for more than full opacity at full strength (it looked the same, but Qt complained).
+
 ## 1.16.1 (December 22, 2026): diagrams, mind maps, mochis from the start and six new wallpapers
 
-(The first 1.16 release: 1.16.0 was tagged, but its build stopped on a flaky test before it was published.)
+(The first 1.16 release: 1.16.0 was tagged, but its build stopped when its tests hit the crash that 1.16.2 fixes, before it was published.)
 
 - **[Mermaid diagrams](Diagrams-and-Mind-Maps#mermaid-diagrams):** type Mermaid code on the left and the diagram draws itself on the right as you type, in your theme's colors and offline. Flowcharts, sequence diagrams, state diagrams, pie charts and mind maps, saved as notes in a *Diagrams* folder.
 - **[Mind maps](Diagrams-and-Mind-Maps#mind-maps):** your main idea in the middle and branches in pastel colors. Tab adds an idea, Enter adds one beside it, drag ideas to move them, fold branches away, undo anything. Saved as an outline note, exported as a picture or copied as Mermaid.

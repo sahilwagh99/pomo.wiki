@@ -1,6 +1,8 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
-## 1.16.3 (December 23, 2026): Pomo starts again
+## 1.16.4 (December 23, 2026): Pomo starts again
+
+(1.16.3 was tagged, but its build stopped on a test that only passed on a newer Python, before it was published.)
 
 - **Pomo opens again.** 1.16.1 and 1.16.2 closed as soon as they started when the agent mochis were on (they are unless you turned them off): the timer asked which agents were connected before Pomo had looked. **Those two versions can't update themselves**, because they never get far enough to check: download `Pomo-Setup.exe` from the [Releases page](https://github.com/sahilwagh99/pomo/releases) and run it. Your history and settings are kept.
 - **A crash leaves a note.** If Pomo ever crashes, `crash.log` in `%APPDATA%\Pomo` says where every part of it was at that moment. Attach it to a bug report. It holds none of your notes, tasks or keys, and it's never sent anywhere. See the [FAQ](FAQ-and-Troubleshooting#general).

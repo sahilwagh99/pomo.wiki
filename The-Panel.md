@@ -4,7 +4,7 @@ Everything you reach for often, one rest of the mouse away. New in 1.11.
 
 ## Opening it
 
-- **Island:** rest the mouse on it for a moment, or click it, and the panel drops down from the top of the screen like a notch opening up.
+- **Island:** rest the mouse on it for a moment, or click it, and the panel grows out of the island's edge of the screen like a notch opening up: down from the top, up from the bottom, or in from the side.
 - **Orb:** click its face (away from Pomo and the buttons) and the panel opens beside it. Double-clicking the time still lets you type a time.
 - **Right-click** the timer and the panel opens on its [Pomo tab](#the-pomo-tab). Right-click again and it tucks away.
 - **Dragging files** onto the island or the orb opens the panel on the Shelf, ready for them.
@@ -19,10 +19,10 @@ The tabs, the date and time, and quick buttons: Ultra focus, a new sticky note, 
 
 | Tab | What's on it |
 |---|---|
-| Home | The timer with Pomo, the clock and today's weather, quick controls (volume, brightness, speakers, lock, Ultra focus, mic, screenshot, a sticky note, focus sounds) and a quick note |
+| Home | The timer with Pomo, the clock and today's weather, quick controls (volume, brightness, speakers, lock, Ultra focus, mic, screenshot, a sticky note, focus sounds) and a Notes card: a quick note, and **Open notes** for your notes |
 | Pomo | Everything that used to be in the right-click menu, as buttons (see [below](#the-pomo-tab)) |
 | Timer | The timer, focus, short break or long break (switching keeps a running timer running), +1, +5, +10 and -1 minute, set task, *just 10 minutes*, your plan (skip to the next task, clear it, your task's note) and today's pomodoros |
-| Notes | A quick note (Ctrl+Enter adds it to today's daily note, or make it a sticky note), recent notes, your sticky notes, and Draw: the [diagram and mind map builders](Diagrams-and-Mind-Maps) |
+| Notes | **Open notes**, a quick note (Ctrl+Enter adds it to today's daily note, or make it a sticky note), recent notes, your sticky notes, and Draw: the [diagram and mind map builders](Diagrams-and-Mind-Maps) |
 | Music | What's playing, with its cover and controls, and the [focus sounds](Focus-Helpers) |
 | Agents | Your [coding agents](Coding-Agents), working, waiting or done, and the changes waiting for your review |
 | Habits | Your [rank](Habits-and-Ranks), today's step and today's habits to tick |

@@ -2,7 +2,7 @@
 
 # Welcome to the Pomo wiki
 
-Pomo is a cozy Pomodoro timer for Windows, starring Pomo the matcha mochi. It sits at the top of your screen (or floats as a little orb), keeps you company while you focus, and keeps an eye on your coding agents. It's free, needs no admin rights, and keeps your data on your PC.
+Pomo is a cozy Pomodoro timer for Windows, starring Pomo the matcha mochi. It sits on the edge of your screen, at the top or wherever you drag it (or floats as a little orb), keeps you company while you focus, and keeps an eye on your coding agents. It's free, needs no admin rights, and keeps your data on your PC.
 
 **[Download Pomo for Windows](https://github.com/sahilwagh99/pomo/releases/latest/download/Pomo-Setup.exe)** (Windows 10 or 11, 64-bit) &middot; [portable zip](https://github.com/sahilwagh99/pomo/releases/latest/download/Pomo-portable.zip) &middot; [all releases](https://github.com/sahilwagh99/pomo/releases)
 

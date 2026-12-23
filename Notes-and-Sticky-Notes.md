@@ -4,7 +4,7 @@ Write down what you learn, linked like a little wiki, and keep little notes on y
 
 ## Notes
 
-Open your notes with the notebook button along the top of the timer, or with *Open notes* on the panel's Notes tab.
+Open your notes with **Open notes** on the panel's Notes card (hover the island, and it's on the Home tab), with the **Notes** button on the open island when the panel is off, or with the notebook button on the orb. The quick note box beside them adds a line to today's daily note without opening anything.
 
 ### Plain Markdown files
 

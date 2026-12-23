@@ -1,5 +1,10 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.18.0 (December 23, 2026): the island goes where you want it, and your notes are easy to find
+
+- **[Drag the island to any screen edge](Using-the-Timer#moving-the-island).** Slide it along the top to wherever suits you, or round a corner to the bottom, left or right edge. It never floats in the middle of the screen. On the left and right it stands up as a column: Pomo on top, the minutes over the seconds, the ring and your agents' mochis below, all upright. It glides from one edge to the next, the panel and the open island grow out of whichever edge it's on, and it stays where you leave it, on that screen if you have more than one. A click is still a click: it only drags once you move the mouse.
+- **[Your notes, one labelled click away](Notes-and-Sticky-Notes#notes).** The panel's Notes card (on Home and the Notes tab) has an **Open notes** button beside its quick note, where there was only a small icon. With the panel off, the open island has a **Notes** button and a *Jot a thought* box: type, press Enter, and the line goes into today's daily note.
+
 ## 1.17.0 (December 23, 2026): Pomo fixes itself, and bug fixes install while you're away
 
 - **If Pomo can't start, it fixes itself.** Should a new version ever fail to start (as 1.16.1 and 1.16.2 did), Pomo gets the fixed version from GitHub, checks it against GitHub's checksum, installs it quietly and opens again, without you downloading anything. When no fix is out yet, a small Windows message says so and points to `crash.log`. The portable zip is pointed to the download page instead. See the [FAQ](FAQ-and-Troubleshooting#updates).

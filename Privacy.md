@@ -23,6 +23,7 @@ Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *Thi
 - **Your habits:** their names, goals and ticks, in `settings.json` and `history.db`.
 - **Your notes:** Markdown files in your notes folder (*Documents\Pomo Notes* unless you chose another). Pomo never sends them anywhere.
 - **Your sticky notes:** their text, colors, places and reminders, in `%APPDATA%\Pomo\stickies.json`.
+- **A crash log:** the time and version each time Pomo starts and, if it ever crashes, which part of Pomo's code was running, in `%APPDATA%\Pomo\crash.log`. It holds none of your notes, tasks or keys, and it's never sent anywhere: you choose whether to attach it to a bug report.
 - **What you copy** (the panel's Clipboard tab): in memory only, never written to disk, gone when Pomo quits; skipped for anything a password manager marks private.
 - **The Shelf's files, the Launcher's apps and your weather city:** their paths and the city, in `settings.json`.
 - **Gaming mode's readings** (what's in front, CPU and GPU use and temperatures, memory, FPS): read on your PC, never saved or sent.

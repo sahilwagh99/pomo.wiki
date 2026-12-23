@@ -12,6 +12,8 @@
 
 **Where did the timer go?** Click Pomo's tray icon (it may be in the hidden icons under the **^**), or press **Ctrl+Alt+Shift+H**. If the orb ended up off-screen, click **Move timer to the bottom-right corner** in *Settings > General*.
 
+**Pomo crashed. How do I report it?** Open an issue on [GitHub](https://github.com/sahilwagh99/pomo/issues) with what you were doing, and attach `crash.log` from `%APPDATA%\Pomo` (from 1.16.3 on). It records each start and, if Pomo crashes, which part of Pomo's code was running at that moment. It holds none of your notes, tasks or keys.
+
 **Can I move my history to a new PC?** Yes, copy `%APPDATA%\Pomo` across with Pomo closed on both. Re-enter your API keys on the new PC. See [Settings](Settings#where-your-data-lives).
 
 ## Updates
@@ -19,6 +21,8 @@
 **How do I update?** From 1.5 on, Pomo does it for you: when a new version is ready, a card offers **Update now**. See [Getting Started](Getting-Started#updating). On 1.4 or earlier, download and run the latest installer once.
 
 **The update card never shows.** Check that updates are on in *Settings > General* and click **Check now**: if a new version is out, the card shows right away. Otherwise the card waits for your break during a focus session and for you to come back when you're away, and *Later* waits until tomorrow. With the timer hidden, look for a Windows notification instead. Copies older than 1.6.1 check every few hours, so a new release can take a while to show up there.
+
+**Pomo 1.16.1 or 1.16.2 closes right after it starts.** That was a bug in those two versions, fixed in 1.16.3. They can't update themselves, since they close before they check: download `Pomo-Setup.exe` from the [Releases page](https://github.com/sahilwagh99/pomo/releases) and run it. Your history and settings are kept.
 
 **The update didn't take.** After two tries that don't work, Pomo offers the download page instead. Download `Pomo-Setup.exe` and run it; your history and settings are kept. Portable copies and copies installed for all users always get a download link instead of the one-click update.
 

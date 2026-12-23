@@ -1,5 +1,10 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.16.3 (December 23, 2026): Pomo starts again
+
+- **Pomo opens again.** 1.16.1 and 1.16.2 closed as soon as they started when the agent mochis were on (they are unless you turned them off): the timer asked which agents were connected before Pomo had looked. **Those two versions can't update themselves**, because they never get far enough to check: download `Pomo-Setup.exe` from the [Releases page](https://github.com/sahilwagh99/pomo/releases) and run it. Your history and settings are kept.
+- **A crash leaves a note.** If Pomo ever crashes, `crash.log` in `%APPDATA%\Pomo` says where every part of it was at that moment. Attach it to a bug report. It holds none of your notes, tasks or keys, and it's never sent anywhere. See the [FAQ](FAQ-and-Troubleshooting#general).
+
 ## 1.16.2 (December 22, 2026): no more random crashes
 
 - **A rare random crash is fixed.** Python tidies up unused objects on whichever thread happens to be busy at the time. When that was one of Pomo's background threads (a chat reply streaming in, the music or system readings) and what it tidied up was a closed window that still had a timer, the timer's next tick could crash Pomo. Pomo now does that tidying on its main thread only, once a second.

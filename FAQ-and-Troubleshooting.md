@@ -24,6 +24,10 @@
 
 **Pomo 1.16.1 or 1.16.2 closes right after it starts.** That was a bug in those two versions, fixed in 1.16.4. They can't update themselves, since they close before they check: download `Pomo-Setup.exe` from the [Releases page](https://github.com/sahilwagh99/pomo/releases) and run it. Your history and settings are kept.
 
+**Pomo closed and opened again while I was away.** That was a bug fix installing itself (from 1.17.0): they go in only when no timer is running or paused and you're away, and Pomo says *Pomo updated itself* when you're back. To have bug fixes ask first, untick *Let bug fixes install themselves while I'm away* in *Settings > General*.
+
+**Pomo says it couldn't start.** From 1.17.0 on, a version that can't start looks for the fixed one and installs it by itself. If you see *there's no fixed version yet*, the fix isn't out: click *Yes* to open the folder with `crash.log` and attach it to an issue on [GitHub](https://github.com/sahilwagh99/pomo/issues). Pomo checks again each time you open it.
+
 **The update didn't take.** After two tries that don't work, Pomo offers the download page instead. Download `Pomo-Setup.exe` and run it; your history and settings are kept. Portable copies and copies installed for all users always get a download link instead of the one-click update.
 
 ## Sound, music and voice

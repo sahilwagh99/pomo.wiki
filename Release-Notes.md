@@ -1,5 +1,11 @@
 Download any version from the [Releases page](https://github.com/sahilwagh99/pomo/releases). From 1.5 on, Pomo updates itself.
 
+## 1.17.0 (December 23, 2026): Pomo fixes itself, and bug fixes install while you're away
+
+- **If Pomo can't start, it fixes itself.** Should a new version ever fail to start (as 1.16.1 and 1.16.2 did), Pomo gets the fixed version from GitHub, checks it against GitHub's checksum, installs it quietly and opens again, without you downloading anything. When no fix is out yet, a small Windows message says so and points to `crash.log`. The portable zip is pointed to the download page instead. See the [FAQ](FAQ-and-Troubleshooting#updates).
+- **[Bug fixes install themselves](Getting-Started#updating).** A bug fix (1.17.1 after 1.17.0) no longer asks: it goes in the next time no timer is running or paused, nothing like your notes or chat is open, and you've stepped away. When you're back, Pomo says *Pomo updated itself to 1.17.1*. If no such moment comes within two days, it asks like any update. New features always ask. Turn it off in *Settings > General*.
+- **`crash.log` keeps more:** errors Pomo got past (in a button, or in the background) go there too, so a bug report can say what went wrong even when Pomo didn't crash.
+
 ## 1.16.4 (December 23, 2026): Pomo starts again
 
 (1.16.3 was tagged, but its build stopped on a test that only passed on a newer Python, before it was published.)

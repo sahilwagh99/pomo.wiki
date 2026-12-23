@@ -14,6 +14,7 @@ Pomo has no account, no server and no analytics. Your history stays on your PC. 
 | You set a city for the weather (the panel's Calendar tab) | Open-Meteo | The name you typed, once, to find the place; then its latitude and longitude about every half hour, for the weather |
 | Every hour, with updates on | GitHub's public API | A request for the latest release. Nothing about you is sent. |
 | An update is ready | GitHub | The installer download |
+| Pomo fails to start (installed copies) | GitHub | A request for the latest release and, if it's a fix, its installer |
 
 Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *This PC* for Talk to Pomo to keep your voice on your PC.
 
@@ -23,7 +24,7 @@ Nothing else leaves your PC. Turn updates off in *Settings > General*. Pick *Thi
 - **Your habits:** their names, goals and ticks, in `settings.json` and `history.db`.
 - **Your notes:** Markdown files in your notes folder (*Documents\Pomo Notes* unless you chose another). Pomo never sends them anywhere.
 - **Your sticky notes:** their text, colors, places and reminders, in `%APPDATA%\Pomo\stickies.json`.
-- **A crash log:** the time and version each time Pomo starts and, if it ever crashes, which part of Pomo's code was running, in `%APPDATA%\Pomo\crash.log`. It holds none of your notes, tasks or keys, and it's never sent anywhere: you choose whether to attach it to a bug report.
+- **A crash log:** the time and version each time Pomo starts and, if it ever crashes, which part of Pomo's code was running, and any error Pomo got past, in `%APPDATA%\Pomo\crash.log`. It holds none of your notes, tasks or keys, and it's never sent anywhere: you choose whether to attach it to a bug report.
 - **What you copy** (the panel's Clipboard tab): in memory only, never written to disk, gone when Pomo quits; skipped for anything a password manager marks private.
 - **The Shelf's files, the Launcher's apps and your weather city:** their paths and the city, in `settings.json`.
 - **Gaming mode's readings** (what's in front, CPU and GPU use and temperatures, memory, FPS): read on your PC, never saved or sent.

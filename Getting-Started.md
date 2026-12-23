@@ -36,6 +36,10 @@ When the card shows up:
 
 You can also update with the *Update* button on the panel's Pomo tab (it lights up when one is ready), or with **Check now** and **Update now** in *Settings > General*, where you can also turn updates off.
 
+**Bug fixes don't ask** (from 1.17.0). A bug fix, like 1.17.1 after 1.17.0, installs by itself the next time no timer is running or paused, nothing like your notes or chat is open, and you've stepped away from the PC. When you're back, Pomo says *Pomo updated itself to 1.17.1*. If no such moment comes within two days, the usual card asks instead. New features always ask. To have bug fixes ask too, untick *Let bug fixes install themselves while I'm away* in *Settings > General*.
+
+**If a new version can't start** (from 1.17.0), Pomo fixes itself: it gets the fixed version from GitHub, checks it, installs it quietly and opens again. When no fix is out yet, a small Windows message says so and points to `crash.log`.
+
 On 1.4 or earlier, download and run the newest installer once; from then on, updates come to you.
 
 ## Uninstall

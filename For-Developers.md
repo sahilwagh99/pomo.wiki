@@ -58,7 +58,7 @@ The workflow in `.github/workflows/release.yml` builds on every push. A version 
 | Music | `media.py` reads Windows' media sessions through WinRT on a background thread |
 | AI | `ai.py` and `providers.py`: the Anthropic SDK, and OpenAI-compatible APIs for the other providers |
 | Keys | `keystore.py` encrypts them with Windows DPAPI |
-| Updates | `updater.py` asks GitHub's API for the latest release, downloads and verifies the installer, and runs it silently (`installer/Pomo.iss`) |
+| Updates | `updater.py` asks GitHub's API for the latest release, downloads and verifies the installer, and runs it silently (`installer/Pomo.iss`); bug fixes go in by themselves when you're away. `releases.py` holds its Qt-free parts, which `rescue.py` uses: it wraps the whole start in `main.py`, and if a start fails, installs the newer release or says there's none |
 | Rewards | `garden.py` (the tree and outfit unlocks), `quests.py` (quests and badges), `room.py` (Pomo's room) |
 | Study | `studypath.py` (your path), `learnloop.py` (the learning loop and focus ladder), `skills.py` (XP, levels and the big picture) and their windows; `wallpaper.py` swaps the desktop wallpaper through Windows' `IDesktopWallpaper` on a worker thread |
 | Notes | `notes.py` (the vault on disk: links, tags, backlinks, search, renaming, the daily note) and `notes_window.py` (the Markdown editor, the side panels and the graph) |
